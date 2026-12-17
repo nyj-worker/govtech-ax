@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GovTech AX 포털</title>
+<meta name="claude:search" content="전국 지자체의 AI 행정 전환(AX) 사례 17건을 찾아보고, 화성특례시와 중랑구 사례, 기술·보안·국비 정보, 교육 기안문을 확인하는 한국어 포털 웹사이트. 당직 AI 시뮬레이터와 도입 방식 진단기를 직접 써볼 수 있다. 흰색과 밝은 회색 바탕에 큰 글자와 파란 포인트를 쓴 제품 소개 사이트 같은 모습. 아카이브, 가이드, 리소스 허브.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--tile:light-dark(#f5f5f7,#161617);--card:light-dark(#fff,#1d1d1f);--ink:light-dark(#1d1d1f,#f5f5f7);--sub:light-dark(#6a6a6f,#a1a1a6);--line:light-dark(#d2d2d7,#3a3a3c);--btn:#0071e3;--link:light-dark(#0066cc,#2997ff);--soft:light-dark(#e8e8ed,#2c2c2e);--r:22px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure,pre{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{font-weight:700;letter-spacing:-.03em;line-height:1.14;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.08}h2{font-size:clamp(30px,4.4vw,48px)}h3{font-size:21px;line-height:1.3;letter-spacing:-.02em}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+button,input{font:inherit;letter-spacing:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;text-align:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid #4da3ff;outline-offset:3px}
+svg{display:block}.ic{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.sub{color:var(--sub)}.small{font-size:14px;line-height:1.5}.lead{font-size:clamp(18px,2vw,22px);line-height:1.5;letter-spacing:-.018em;max-width:34em;text-wrap:pretty}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 22px;border-radius:99px;background:var(--btn);color:#fff;font-size:16px;font-weight:500;transition:background .2s,transform .2s;white-space:nowrap}.pill:hover{background:#0077ed;text-decoration:none}.pill:active{transform:scale(.97)}
+.pill.line{background:none;box-shadow:inset 0 0 0 1px currentColor;color:var(--link)}.pill.line:hover{background:var(--btn);color:#fff;box-shadow:none}
+.pill.gray{background:var(--soft);color:var(--ink)}.pill.gray:hover{background:var(--line)}
+.wrap{max-width:1120px;margin-inline:auto}.band{padding:clamp(56px,8vw,104px) max(22px,5vw)}.band.t{background:var(--tile)}
+.hd{margin-bottom:clamp(28px,4vw,48px)}.hd p{margin-top:14px}
+.seg{display:inline-flex;background:var(--soft);border-radius:99px;padding:3px;max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar,.row::-webkit-scrollbar{display:none}
+.seg button{flex:none;min-height:40px;padding:0 18px;border-radius:99px;font-size:15px;font-weight:500;white-space:nowrap;transition:background .25s,color .25s}.seg button[aria-pressed=true]{background:light-dark(#fff,#636366);box-shadow:0 1px 4px #0002}
+.view{display:none}.view.on{display:block;animation:in .5s cubic-bezier(.2,.7,.2,1)}@keyframes in{from{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+#nav{position:sticky;top:0;z-index:20;background:light-dark(#fbfbfdd9,#161617d9);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px)}
+#nav>div{max-width:1120px;margin:auto;height:52px;padding-inline:max(22px,2vw);display:flex;align-items:center;justify-content:space-between;gap:12px}
+#nav .brand{font-weight:700;color:var(--ink);font-size:17px;white-space:nowrap}#nav nav{display:flex;gap:4px}#nav nav a{color:var(--ink);opacity:.82;font-size:14px;padding:12px;white-space:nowrap}#nav a:hover{text-decoration:none;opacity:1}#nav nav a[aria-current]{opacity:1;font-weight:600;color:var(--link)}
+#nav .ib{display:flex}#nav .ib button{width:44px;height:44px;display:grid;place-items:center}#burger{display:none!important}
+#menu{display:none}
+@media(max-width:860px){#nav nav{display:none}#burger{display:grid!important}
+#menu{display:block;position:fixed;inset:52px 0 0;background:var(--bg);z-index:19;padding:20px 28px;overflow:auto;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.28s}
+#menu.on{visibility:visible;opacity:1;transform:none}#menu a{display:block;padding:11px 0;font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--ink)}}
+</style>
+<header id="nav"><div>
+<a class="brand" href="#home">GovTech AX 포털</a>
+<nav aria-label="주 메뉴"></nav>
+<div class="ib"><button id="openSearch" aria-label="검색"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button><button id="burger" aria-label="메뉴" aria-expanded="false" aria-controls="menu"><svg class="ic" viewBox="0 0 24 24"><path d="M4 9h16M4 15.5h16"/></svg></button></div>
+</div></header>
+<div id="menu"></div>
+
+<main>
+<!-- ============ 홈 ============ -->
+<style>
+#hero{background:var(--tile);text-align:center;padding:clamp(44px,6vw,76px) max(22px,4vw) 0;overflow:hidden}
+#hero .lead{margin:18px auto 0}#hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.stage{display:grid;grid-template-columns:1fr 340px 1fr;gap:clamp(24px,5vw,72px);max-width:1080px;margin:clamp(32px,4vw,52px) auto 0;text-align:left;align-items:center}
+.phone{height:500px;border-radius:54px 54px 0 0;background:#0b0b0d;padding:12px 12px 0;box-shadow:inset 0 0 0 2px #55565b,inset 0 0 0 5px #1b1b1e,0 30px 70px -20px #0006;align-self:end}
+.scr{height:100%;border-radius:43px 43px 0 0;background:linear-gradient(#17243f,#0d1322 60%);color:#f5f5f7;padding:14px 18px;font-size:14px;line-height:1.5;overflow:hidden;position:relative}
+.scr .isl{width:96px;height:27px;border-radius:20px;background:#000;margin:0 auto 16px}.scr .who{text-align:center;margin-bottom:18px}.scr .who b{display:block;font-size:19px;font-weight:600}.scr .who span{color:#a9b3c9;font-size:13px}
+.say{background:#ffffff1f;border-radius:18px 18px 18px 5px;padding:11px 14px;margin-right:22px}.ans{background:#0a78ec;border-radius:18px 18px 5px 18px;padding:11px 14px;margin:10px 0 0 22px}
+.scr .res{margin-top:10px;font-size:13px;color:#c6cde0;display:flex;justify-content:space-between;gap:10px;padding:9px 14px;border-radius:14px;background:#00000040}.scr .res b{color:#fff;font-weight:600}
+.pop{animation:pop .45s cubic-bezier(.2,.8,.2,1) both}@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+mark{background:#ffd60a;color:#1d1d1f;border-radius:5px;padding:0 5px;font-weight:600;font-size:.94em;white-space:nowrap}
+#scen button{display:block;width:100%;padding:15px 0;font-size:19px;font-weight:600;color:var(--sub);border-bottom:1px solid var(--line);transition:color .2s}#scen button[aria-pressed=true],#scen button:hover{color:var(--ink)}#scen button span{display:block;font-size:14px;font-weight:400;color:var(--sub)}
+#steps li{padding:14px 0;opacity:.35;transition:opacity .4s}#steps li.on{opacity:1}#steps b{display:block;font-size:19px;font-weight:600}#steps span{font-size:15px;color:var(--sub)}
+@media(max-width:860px){.stage{grid-template-columns:minmax(0,1fr);gap:22px;justify-items:center}#scen{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;width:calc(100% + 44px);margin-inline:-22px;padding:3px 22px}#scen::-webkit-scrollbar{display:none}#scen button{flex:none;width:auto;min-height:44px;padding:0 18px;border:0;border-radius:99px;background:var(--soft);font-size:15px;color:var(--ink)}#scen button span{display:none}#scen button[aria-pressed=true]{background:var(--ink);color:var(--bg)}#steps{display:none}.phone{width:min(340px,100%)}}
+
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}.tl{background:var(--tile);padding:clamp(40px,5vw,60px) 24px 0;text-align:center;display:flex;flex-direction:column;align-items:center;overflow:hidden;min-height:560px}.tl.w{grid-column:1/-1}.tl h2{font-size:clamp(30px,3.6vw,44px)}.tl>p{margin-top:10px;font-size:clamp(17px,1.6vw,20px);line-height:1.45;max-width:26em;text-wrap:balance}.tl .go{display:flex;gap:22px;margin-top:14px;font-size:17px;flex-wrap:wrap;justify-content:center}.tl .go a{padding:8px 0}.tl .go a::after{content:"›";margin-left:5px}.tl .pic{margin-top:auto;width:100%;padding-top:32px}
+.tl.blue{background:#0068d1;color:#fff}.tl.blue .go a{color:#fff}.tl.blue .seg{background:#ffffff2e;margin-top:20px}.tl.blue .seg button[aria-pressed=true]{background:#fff;color:#0058b0}
+.tl.ink{background:light-dark(#1d1d1f,#161617);color:#f5f5f7}.tl.ink .go a{color:#4da8ff}.tl.ink .cap{color:#a1a1a6}
+#dial{max-width:460px;margin:0 auto clamp(40px,5vw,60px);display:block;width:100%}#dial line{stroke:#fff;stroke-width:7;stroke-linecap:round;opacity:.22;transition:opacity .3s}#dial line.on{opacity:1}
+#dial text{fill:#fff;text-anchor:middle;font-weight:700;letter-spacing:-.05em}
+#dots{display:grid;grid-template-columns:repeat(27,1fr);gap:clamp(3px,.55vw,7px);max-width:500px;margin:0 auto}#dots i{aspect-ratio:1;border-radius:50%;background:#4a4a4e}#dots i.a{background:#2997ff}.cap{font-size:14px;padding:18px 0 28px}
+#hours{display:grid;gap:8px;max-width:520px;margin:0 auto 40px;text-align:left}#hours div{display:flex;gap:6px;align-items:stretch}#hours div>b{flex:none;width:44px;font-size:14px;align-self:center}#hours a{flex:1 1 0;height:74px;border-radius:12px;background:light-dark(#d9e8fb,#17395f);color:light-dark(#0b3a70,#cfe5ff);font-size:13px;line-height:1.3;padding:10px;overflow:hidden;font-weight:500}#hours a.k{background:#0071e3;color:#fff}#hours a:hover{text-decoration:none;filter:brightness(1.06)}
+#wall{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 22px;max-width:1000px;margin:0 auto 52px}#wall button{font-size:clamp(23px,3.5vw,42px);font-weight:700;letter-spacing:-.04em;line-height:1.4;color:var(--ink);transition:color .2s}#wall button:hover{color:var(--link)}
+.nest{border-radius:34px;padding:18px 20px;text-align:left;width:100%;display:block}.mini{max-width:440px;margin:0 auto 48px}.mini .nest{font-weight:600;font-size:16px}
+#ask{max-width:460px;margin:0 auto 48px;text-align:left;display:grid;gap:10px}#ask a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);color:var(--ink);border-radius:18px;padding:18px 20px;font-weight:600}#ask a:hover{text-decoration:none;color:var(--link)}#ask span{color:var(--sub);font-weight:400;font-size:15px}
+@media(max-width:860px){.tiles{grid-template-columns:minmax(0,1fr)}.tl{min-height:0}.tl .pic{padding-top:34px}}
+</style>
+<section class="view on" id="home">
+<div id="hero">
+<h1>지자체 AI 전환,<br>사례부터 결재까지.</h1>
+<p class="lead">앞서 시작한 지자체의 방식을 살펴보고, 기안문과 교육안을 바로 가져다 쓰세요.</p>
+<div class="cta"><a class="pill" href="#cases">전국 사례 보기</a><a class="pill line" href="#tools">시뮬레이터 써보기</a></div>
+<div class="stage">
+<div id="scen" role="group" aria-label="민원 상황 선택"></div>
+<div class="phone" aria-live="polite"><div class="scr"><div class="isl"></div><div class="who"><b>야간 당직 AI</b><span>가상의 민원 예시</span></div><div id="call"></div></div></div>
+<ol id="steps"><li><b>개인정보를 가립니다</b><span>이름과 전화번호는 AI에 전달되기 전에 바뀝니다.</span></li><li><b>급한 일인지 판별합니다</b><span>화재 같은 긴급 신고는 바로 사람에게 연결합니다.</span></li><li><b>담당 부서와 답변을 찾습니다</b><span>매뉴얼에 없는 내용은 추측하지 않습니다.</span></li></ol>
+</div></div>
+<div class="tiles">
+<div class="tl blue w"><h2>60분 걸리던 위생신고를 10분에.</h2><p>화성특례시 공무원이 직접 만든 ‘위-원’.<br>들러야 할 창구도 6곳에서 1곳으로 줄었습니다.</p><div class="seg" id="dialSeg" role="group" aria-label="처리 시간 비교"><button aria-pressed="false" data-m="60">도입 전</button><button aria-pressed="true" data-m="10">위-원 도입 후</button></div><div class="go"><a href="#hwaseong">화성특례시 살펴보기</a></div><div class="pic"><svg id="dial" viewBox="0 0 600 600" role="img" aria-label="60분 눈금 중 처리 시간만큼 켜진 시계"><g></g><text x="300" y="350" font-size="140"></text></svg></div></div>
+<div class="tl ink"><h2>직원이 고른 AI 도구 10가지.</h2><p>중랑구는 과제를 위에서 정하지 않고 369명의 투표에 맡겼습니다.</p><div class="go"><a href="#jungnang">중랑AX10 살펴보기</a></div><div class="pic"><div id="dots" role="img" aria-label="투표에 참여한 369명 중 193표"></div><p class="cap">점 하나가 직원 한 명. 파란 점은 1위 ‘민원 담당부서 찾기’가 받은 193표입니다.</p></div></div>
+<div class="tl"><h2>3일이면 내 업무 도구가 생깁니다.</h2><p>21시간 실습 시간표와 프롬프트, 46,000천원 예산표까지 담았습니다.</p><div class="go"><a href="#school">교육 과정 보기</a><a href="#draft">기안문 가져가기</a></div><div class="pic"><div id="hours"></div></div></div>
+<div class="tl w"><h2>전국 17건, 이름을 눌러보세요.</h2><p class="sub">추진 배경, 구현 방식, 성과를 한 장에 정리했습니다.</p><div class="pic"><div id="wall"></div></div></div>
+<div class="tl"><h2>데이터 등급이 도입 방식을 정합니다.</h2><p>공개, 민감, 기밀. 등급별로 알맞은 구조와 예산이 다릅니다.</p><div class="go"><a href="#security">보안 등급 보기</a><a href="#funding">국비 사업 보기</a></div><div class="pic"><div class="mini"><div class="nest" style="background:light-dark(#d9e8fb,#17395f);color:light-dark(#0b3a70,#cfe5ff)">공개 · 외부 API<div class="nest" style="background:light-dark(#8fc0f5,#1c5c9e);color:light-dark(#062a52,#fff);margin-top:14px">민감 · 인증 클라우드<div class="nest" style="background:#0062c4;color:#fff;margin-top:14px;padding-block:34px">기밀 · 폐쇄망</div></div></div></div></div></div>
+<div class="tl"><h2>우리 기관이라면 어떻게 할까요.</h2><p>네 가지만 고르면 도입 방식과 맞는 국비 사업을 알려드립니다.</p><div class="pic"><div id="ask"><a href="#matcher">도입 방식 진단 <span>네 문항</span></a><a href="#simulator">당직 AI 시뮬레이터 <span>직접 입력</span></a><a href="#prompts">실습 프롬프트 <span>세 가지, 복사해서 사용</span></a><a href="#draft">내부결재 기안문 <span>기관명 자동 반영</span></a></div></div></div>
+</div>
+</section>
+
+<!-- ============ 전국 사례 ============ -->
+<style>
+.top{padding:clamp(52px,7vw,96px) max(22px,5vw) clamp(28px,4vw,44px)}.top .lead{margin-top:18px}.jump{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;margin-top:26px;font-size:16px}.jump::-webkit-scrollbar{display:none}.jump a{flex:none;padding:8px 0}
+.bar{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}.field{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:14px;padding:0 14px;min-height:46px;box-shadow:inset 0 0 0 1px var(--line);color:var(--sub)}.field:focus-within{box-shadow:inset 0 0 0 2px var(--btn)}.field input{border:0;background:none;outline:0;width:100%;font-size:16px;min-height:44px;color:var(--ink)}
+#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#grid button{background:var(--card);border-radius:var(--r);padding:26px;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s;min-height:290px}#grid button:hover{transform:scale(1.015);box-shadow:0 12px 34px #0000001c}#grid .c{font-size:14px;color:var(--sub)}#grid h3{font-size:25px;margin:4px 0 3px}#grid .n{font-weight:600}#grid p{font-size:15px;color:var(--sub);margin-top:12px}#grid .p{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:center;color:var(--link);font-size:15px}
+@media(max-width:940px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){#grid{grid-template-columns:minmax(0,1fr)}#grid button{min-height:0;padding:22px}.bar .field{width:100%}.bar .seg{width:100%}}
+table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;font-weight:600;font-size:14px;color:var(--sub);padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:bottom}td{padding:18px 14px 18px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:600}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:block;padding:18px 0;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-size:19px}.stack td:nth-child(n+3){color:var(--sub)}}
+</style>
+<section class="view" id="cases">
+<div class="top"><div class="wrap"><h1>전국 사례</h1><p class="lead">17건을 다섯 유형으로 나눴습니다. 카드를 누르면 자세한 내용과 관련 기사 검색으로 이어집니다.</p></div></div>
+<div class="band t" style="padding-top:36px"><div class="wrap">
+<div class="bar"><div class="seg" id="filt" role="group" aria-label="유형 필터"></div><label class="field"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="nat-search" type="search" placeholder="청양, 119, 효돌" aria-label="사례 검색" autocomplete="off"></label></div>
+<p class="small sub" id="cnt" aria-live="polite" style="margin-bottom:14px"></p><div id="grid"></div></div></div>
+<div class="band"><div class="wrap"><div class="hd"><h2>유형별로 비교하면</h2></div>
+<table class="stack"><thead><tr><th>유형</th><th>대표 지자체</th><th>핵심 사업</th><th>특징과 성과</th></tr></thead><tbody>
+<tr><td>직원 주도 실무</td><td>중랑, 청양, 화성, 제주, 강남, 세종</td><td>중랑AX10, 청양형 AX, 위-원</td><td>현업 수요로 자체 개발. 민원 60분을 10분으로, 현수막 조치를 3시간 이내로 단축</td></tr>
+<tr><td>재난·당직 자동화</td><td>충남, 강원, 김포, 양천</td><td>차세대 119, AI 당직원, 당직ON</td><td>야간 민원과 신고 폭주에 음성봇·콜봇이 실시간 대응하고 긴급 건은 연계</td></tr>
+<tr><td>광역 통합 플랫폼</td><td>경기도, 서울특별시</td><td>경기 생성형 AI, 내부망 LLM+RPA</td><td>보안을 갖춘 내부망 환경. 서울시는 월 2,000시간 이상 자동 처리</td></tr>
+<tr><td>대민 돌봄·소상공인</td><td>경기, 당진, 인천, 부천, 강원, 경북</td><td>AI+돌봄, 효돌, AI복지콜, 안심경영</td><td>고독사 예방과 사각지대 발굴. 경북 참여 점포 64.3%가 매출·유입 변화 체감</td></tr>
+<tr><td>지역 주력 산업</td><td>서남·대경·동남권, 전북, 경남</td><td>2.3조 원 지역 AX R&amp;D, 피지컬AI</td><td>모빌리티·로봇·조선·에이지테크·제조 현장에서 AI 융합 실증</td></tr>
+</tbody></table></div></div>
+</section>
+
+<!-- ============ 화성 ============ -->
+<style>
+.booths{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.4vw,18px);margin:36px 0}.booths svg{width:100%;transition:opacity .5s,filter .5s}.booths .off{opacity:.22;filter:grayscale(1)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.nums b{display:block;font-size:clamp(38px,6vw,72px);font-weight:700;letter-spacing:-.05em;line-height:1.1;font-variant-numeric:tabular-nums}.nums span{color:var(--sub);font-size:16px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;border-top:1px solid var(--line);margin-top:48px;padding-top:26px}.figs b{display:block;font-size:26px;font-weight:700;letter-spacing:-.03em}.figs span{font-size:15px;color:var(--sub)}
+.axis{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:20px 48px;padding:40px 0;border-top:1px solid var(--line)}.axis>h3{font-size:28px;letter-spacing:-.03em}
+details{border-bottom:1px solid var(--line)}details:last-child{border:0}summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:17px 0;font-weight:600;font-size:19px;line-height:1.35}summary::-webkit-details-marker{display:none}summary small{display:block;font-size:14px;font-weight:400;color:var(--sub);margin-top:3px}summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--sub);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .3s;margin-right:5px}details[open] summary::after{transform:rotate(225deg)}details>div{padding:0 32px 22px 0;color:var(--sub);font-size:16px}details div strong{color:var(--ink);font-weight:600}.axis details:first-child summary{padding-top:4px}
+@media(max-width:700px){.booths{grid-template-columns:repeat(3,1fr)}.nums{gap:12px}.figs{grid-template-columns:1fr 1fr}.axis{grid-template-columns:minmax(0,1fr);gap:14px}.nums span{font-size:14px}}
+</style>
+<section class="view" id="hwaseong">
+<div class="top"><div class="wrap"><h1>화성특례시</h1><p class="lead">AI혁신학교에서 배운 공무원이 인허가 도구를 직접 만들고, 시가 보안 검토와 공식 챗봇 탑재, 전담 조직(AI스마트실)으로 뒷받침합니다.</p></div></div>
+<div class="band t"><div class="wrap">
+<div class="bar" style="margin:0"><h2>위생신고 창구의 변화</h2><div class="seg" id="boothSeg" role="group" aria-label="도입 전후"><button aria-pressed="false" data-k="0">도입 전</button><button aria-pressed="true" data-k="1">위-원 도입 후</button></div></div>
+<div class="booths" id="booths" aria-hidden="true"></div>
+<div class="nums"><div><b id="n1">10분</b><span>처리 시간</span></div><div><b id="n2">1곳</b><span>방문 창구</span></div><div><b id="n3">1개</b><span>방문 청사</span></div></div>
+<div class="figs"><div><b>7종</b><span>생략한 구비서류</span></div><div><b>1억 원</b><span>행안부 특별교부세</span></div><div><b>17건</b><span>타 기관에 개방한 자체 개발 도구</span></div><div><b>56~60개</b><span>MARS 2026 참여 기업·기관</span></div></div>
+</div></div>
+<div class="band"><div class="wrap"><div class="hd"><h2>네 갈래로 추진합니다</h2></div>
+<div class="axis"><h3>인허가와 실무 자동화</h3><div>
+<details open><summary><span>위-원(WE-ONE), 위생신고 도우미<small>2027년 1월 코리봇 탑재, 3월 정식 운영</small></span></summary><div>만세구청 나현희 주무관이 AI혁신학교 3일 과정을 마친 뒤 <strong>퇴근 후 120시간</strong>을 들여 바이브코딩으로 직접 개발했습니다. 2개 청사 6개 창구(60분)를 창구 1곳(10분)으로 줄이고 서류 7종을 생략합니다. 개인정보는 서버에 저장하지 않습니다. AI화성 챌린지 대상, 행안부 특교세 1억 원, 2026 AI 혁신대상 특별상을 받았습니다.</div></details>
+<details><summary><span>AI 기반 스마트 도로점용 플랫폼<small>2026년 12월 시범, 2027년 1월 1일 정식 가동</small></span></summary><div>AI 사전진단, 온라인 신청과 수수료 납부, 온나라 공문·허가증 자동생성을 전국 최초로 통합했습니다. 점용료를 자동 산출하고 GIS로 이력을 관리합니다.</div></details>
+<details><summary><span>화성MCP와 공문AI<small>2026년 10월 본격 추진</small></span></summary><div>평소 쓰는 AI에서 시 행정정보를 조회하고 신청까지 잇는 연동 방식입니다. 공문AI를 포함해 자체 개발한 17건을 다른 기관에 개방했습니다.</div></details></div></div>
+<div class="axis"><h3>24시간 민원과 당직</h3><div>
+<details open><summary><span>AI당직봇 1577-4200<small>2026년 10월 19일 개시</small></span></summary><div>평일 야간(18:00~09:00)과 휴일 24시간 AI가 먼저 응대하고, 요청하면 직원에게 바로 연결합니다. <a href="https://www.youtube.com/watch?v=toC6zRoIhjQ" target="_blank" rel="noopener">운영 안내 영상 보기</a></div></details>
+<details><summary><span>코리봇<small>옛 ‘화성in’, 시 공식 AI 챗봇</small></span></summary><div>위생신고 도우미를 비롯한 원스톱 민원 기능을 한곳에 모읍니다.</div></details>
+<details><summary><span>예측형 행정</span></summary><div>데이터 온톨로지를 바탕으로 반복 민원과 도시 문제를 미리 감지해 먼저 대응합니다.</div></details></div></div>
+<div class="axis"><h3>조직과 교육</h3><div>
+<details><summary><span>AI혁신학교와 매뉴얼</span></summary><div>71시간 AI챔피언 교육, 5급 이상 간부 200명 실습을 진행했고, 공무원이 집필한 「바이브코딩 완전매뉴얼」을 배포했습니다.</div></details>
+<details><summary><span>2026 AI화성 챌린지<small>107건 응모</small></span></summary><div>H-AIDA 5개 기관이 공동 개최했으며 우수작은 정식 시스템으로 만들도록 지원합니다.</div></details>
+<details><summary><span>AI스마트실과 자문단<small>자문단 37명</small></span></summary><div>5개년 로드맵인 「화성시 인공지능 종합계획(2027~2031)」을 수립합니다.</div></details></div></div>
+<div class="axis"><h3>도시와 산업</h3><div>
+<details><summary><span>MARS 2026<small>2026년 11월, 코엑스</small></span></summary><div>지방정부 최초의 AI 엑스포로 현대차, 기아, KAIST 등 56~60개 기업·기관이 참여했습니다.</div></details>
+<details><summary><span>제조업과 우주항공</span></summary><div>2만 6천여 제조업체를 기반으로 산업 AX를 넓히고, 우주항공산업 추진단으로 새 성장 분야를 준비합니다.</div></details></div></div>
+</div></div>
+</section>
+
+<!-- ============ 중랑 ============ -->
+<style>
+.funnel{display:flex;align-items:start;gap:clamp(10px,2vw,26px);margin:34px 0 0}.funnel div{flex:1}.funnel b{display:block;font-size:clamp(28px,5.4vw,64px);font-weight:700;letter-spacing:-.05em;line-height:1.1;white-space:nowrap}.funnel span{font-size:15px;color:var(--sub)}.funnel svg{color:var(--sub);margin-top:clamp(6px,2vw,24px)}
+.vote{display:grid;gap:22px}.vote p{display:flex;justify-content:space-between;font-weight:600;font-size:19px;margin-bottom:8px}.vote i{display:block;height:14px;border-radius:9px;background:var(--soft);overflow:hidden}.vote i::before{content:"";display:block;height:100%;width:var(--w);background:var(--btn);border-radius:9px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px)}
+.list li{padding:15px 0;border-bottom:1px solid var(--line)}.list li:last-child{border:0}.list b{font-weight:600}.list span{display:block;color:var(--sub);font-size:16px}
+.creed{background:#0068d1;color:#fff;text-align:center}.creed h2{font-size:clamp(34px,6vw,64px)}.creed p{margin-top:18px;font-size:18px;opacity:.95}
+.road{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;position:relative}.road li{border-top:4px solid var(--line);padding-top:20px}.road li.now{border-color:var(--btn)}.road b{font-size:30px;font-weight:700;letter-spacing:-.03em;display:block}.road h3{margin:14px 0 6px}.road .now span{color:var(--link);font-weight:600}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.four h3{font-size:24px;margin-bottom:4px}
+@media(max-width:560px){.funnel svg{display:none}.funnel div:first-child{flex:1.5}.funnel b{font-size:27px}}
+@media(max-width:780px){.two,.road{grid-template-columns:minmax(0,1fr)}.four{grid-template-columns:1fr 1fr}.road li{border-top:0;border-left:4px solid var(--line);padding:0 0 10px 20px}}
+</style>
+<section class="view" id="jungnang">
+<div class="top"><div class="wrap"><h1>서울 중랑구</h1><p class="lead">‘중랑AX10’은 실무 직원이 필요한 AI 도구를 투표로 고르고 개발에도 참여하는 사업입니다. 기획예산과가 맡고 있으며 2027년 1월 보급합니다.</p></div></div>
+<div class="band t"><div class="wrap"><h2>1,000여 건에서 10가지로</h2>
+<div class="funnel"><div><b>1,000여 건</b><span>국내외 사례 분석</span></div><svg class="ic" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg><div><b>20개</b><span>후보 과제</span></div><svg class="ic" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg><div><b>10종</b><span>369명 투표로 확정</span></div></div>
+<div class="two" style="margin-top:64px"><div><h3 style="margin-bottom:22px">가장 많은 표를 받은 도구</h3><div class="vote"><div><p><span>민원 담당부서 찾기</span><span>193표</span></p><i style="--w:52.3%"></i></div><div><p><span>야간·휴일 당직AI</span><span>182표</span></p><i style="--w:49.3%"></i></div></div><p class="small sub" style="margin-top:14px">막대 전체 길이는 투표 참여자 369명입니다.</p></div>
+<div><h3 style="margin-bottom:8px">함께 선정된 도구</h3><ul class="list"><li><b>공문 초안 작성 지원</b></li><li><b>법령·통계·예산 질의</b></li><li><b>수의계약 서류 지원</b></li></ul></div></div>
+<div class="figs"><div><b>11.27~12.2</b><span>2026년 직원 투표</span></div><div><b>12.7</b><span>공공 AX 전문가 3명 멘토단 위촉</span></div><div><b>2027.1</b><span>전 부서 보급</span></div><div><b>보급 이후</b><span>활용 사례를 모으는 전용 플랫폼 구축</span></div></div>
+<p class="lead" style="margin-top:48px"><b>다른 지자체라면.</b> <span class="sub">당직이나 민원 안내처럼 반복되는 업무부터 시작하세요. 효과를 빨리 확인할 수 있습니다.</span></p>
+</div></div>
+<div class="band creed"><div class="wrap"><h2>AI는 거들고,<br>최종 판단과 책임은<br>사람이 진다.</h2><p>중랑AX 2030의 핵심 철학</p></div></div>
+<div class="band" id="roadmap"><div class="wrap"><div class="hd"><h2>중랑AX 2030</h2><p class="lead sub">비전은 ‘주민의 삶을 바꾸는 공공 인공지능 전환 기준도시’. 2026년 11월 19일 전략포럼에서 초안을 공개했고 2027년 1월 확정합니다.</p></div>
+<ol class="road"><li class="now"><span class="small">1단계, 진행 중</span><b>2026</b><h3>추격: 기반을 만들고 작은 성공을 쌓기</h3><p class="sub">10월 중랑AI혁신팀 신설, AI 활용법 학습, ‘글주임’과 ‘중랑AX10’ 같은 시범 도구 발굴</p></li><li><span class="small sub">2단계</span><b>2027</b><h3>추월: 고유한 업무 방식 만들기</h3><p class="sub">중랑AX10 전 부서 보급, 신규 사업 기획 때 ‘AI 인지적 관점’ 검토 의무화</p></li><li><span class="small sub">3단계</span><b>2028~2030</b><h3>기준도시: 주민이 체감하고 전국으로</h3><p class="sub">소상공인·돌봄·복지 등 생활 분야로 확산, 공공 AX 표준 모델 전파</p></li></ol></div></div>
+<div class="band t"><div class="wrap"><div class="hd"><h2>이공삼공 전략</h2><p class="lead sub">정책 프레임워크 ‘이공삼공 PILOT’의 네 가지 원칙입니다.</p></div><div class="four"><div><h3>이음</h3><p class="sub">주민과의 연결 유지</p></div><div><h3>공유</h3><p class="sub">성과와 지식의 내부 확산</p></div><div><h3>삼삼오오</h3><p class="sub">소규모 실무팀 협업</p></div><div><h3>공개</h3><p class="sub">투명하고 납득할 수 있는 활용</p></div></div>
+<div class="hd" style="margin:72px 0 12px"><h2>누가 움직이나</h2></div><ul class="list"><li><b>중랑AI혁신팀</b><span>전담 조직</span></li><li><b>AI-파트너스</b><span>부서별 실무자 38명</span></li><li><b>중랑AX 목요클래스</b><span>동료가 가르치는 특강 ‘누가누배’</span></li><li><b>AI 주무관 ‘글주임’</b><span>인사말 작성에 먼저 도입</span></li><li><b>중랑AX 전략자문위원회</b><span>민관 거버넌스</span></li></ul></div></div>
+</section>
+
+<!-- ============ 기술 ============ -->
+<style>
+.pipe{display:grid;align-items:start;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin-top:10px}.pipe::before{content:"";position:absolute;left:10%;right:10%;top:27px;height:2px;background:var(--line)}.pipe button{text-align:center;position:relative;padding:0 4px;font-weight:600;font-size:16px;line-height:1.35}.pipe i{display:grid;place-items:center;width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 2px var(--line);color:var(--sub);transition:.3s}.pipe .ic{width:24px;height:24px}.pipe .past i{box-shadow:inset 0 0 0 2px var(--btn);color:var(--link)}.pipe [aria-pressed=true] i{background:var(--btn);color:#fff;box-shadow:none;transform:scale(1.12)}
+#pd{margin-top:36px;background:var(--card);border-radius:var(--r);padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 32px;align-items:end}#pd h3{font-size:28px;margin-bottom:10px}.rb{display:flex;gap:10px}.rb button{width:46px;height:46px;border-radius:50%;background:var(--soft);display:grid;place-items:center}.rb button:disabled{opacity:.35;cursor:default}
+.sec{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center}.sec button.nest,.sec .nest{transition:box-shadow .3s}.nest{cursor:pointer}.mini .nest{cursor:default}.nest.sel{box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--btn)}
+#secd h3{font-size:30px}#secd dl{margin-top:18px}dl.kv div{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:13px 0;border-top:1px solid var(--line)}dl.kv dt{color:var(--sub)}dl.kv dd{font-weight:500}
+.code{background:#1d1d1f;color:#f5f5f7;border-radius:var(--r);overflow:hidden}.code header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px 14px 24px;border-bottom:1px solid #3a3a3c;font-weight:600}.code pre{padding:22px 24px 26px;white-space:pre-wrap;font:400 14.5px/1.75 ui-monospace,SFMono-Regular,Menlo,"Pretendard Variable","Noto Sans KR",monospace;letter-spacing:0;overflow-wrap:anywhere}.code .pill{min-height:40px;padding:0 18px;font-size:15px}
+.fund h3{font-size:24px}.fund li b{font-size:18px}
+@media(max-width:780px){.pipe{grid-template-columns:repeat(5,minmax(0,1fr))}.pipe button{font-size:13px}.pipe i{width:46px;height:46px}.pipe::before{top:22px}#pd{grid-template-columns:minmax(0,1fr)}.sec{grid-template-columns:minmax(0,1fr)}dl.kv div{grid-template-columns:5.2em minmax(0,1fr)}}
+</style>
+<section class="view" id="tech">
+<div class="top"><div class="wrap"><h1>기술, 보안, 국비</h1><p class="lead">당직 AI가 답을 만드는 과정부터 보안 등급별 도입 방식, 신청할 수 있는 국비 사업까지 정리했습니다.</p><div class="jump"><a href="#pipeline">처리 과정</a><a href="#security">보안 등급</a><a href="#sysprompt">시스템 프롬프트</a><a href="#funding">국비 사업</a></div></div></div>
+<div class="band t" id="pipeline"><div class="wrap"><div class="hd"><h2>민원 한 건이 답이 되기까지</h2></div><div class="pipe" id="pipe"></div><div id="pd" aria-live="polite"></div></div></div>
+<div class="band"><div class="wrap"><div class="two"><div><h2 style="font-size:32px;margin-bottom:14px">정확하게 찾는 기술</h2><ul class="list"><li><b>HWP·PDF 표 파싱</b><span>업무분장표의 행과 열을 마크다운 표나 JSON으로 정제합니다.</span></li><li><b>Parent-Child 청킹</b><span>세부 항목으로 찾고 상위 부서와 내선까지 함께 전달합니다. 구버전 문서는 <code>is_active: false</code>로 걸러냅니다.</span></li><li><b>하이브리드 검색</b><span>BM25 키워드 검색과 벡터 검색을 5:5 또는 4:6으로 섞고 Reranker로 다시 정렬합니다.</span></li></ul></div>
+<div><h2 style="font-size:32px;margin-bottom:14px">끊기지 않는 통화</h2><ul class="list"><li><b>1.5초 이내 응답</b><span>음성 인식, 답변 생성, 음성 합성을 스트리밍으로 잇습니다.</span></li><li><b>자연스러운 말 순서</b><span>0.6~0.8초 침묵으로 말이 끝났는지 판단하고(VAD), 중간에 끼어들어도 반응합니다(Barge-in).</span></li><li><b>긴급 키워드 즉시 전환</b><span>화재, 자살 같은 단어는 AI 판단을 거치지 않고 규칙에 따라 사람에게 연결합니다.</span></li></ul></div></div></div></div>
+<div class="band t" id="security"><div class="wrap"><div class="hd"><h2>데이터 등급별 도입 방식</h2><p class="lead sub">N2SF 등급을 눌러 알맞은 방식과 예산, 기간을 확인하세요.</p></div>
+<div class="sec"><div id="nest"></div><div id="secd" aria-live="polite"></div></div>
+<div class="figs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))"><div><b>망연계 게이트웨이</b><span>개인정보를 가린 뒤, 입력을 학습하지 않는(Zero Data Retention) 기업용 API를 씁니다.</span></div><div><b>범정부 AI 공통기반</b><span>GPU를 사지 않고 국가정보자원관리원 인프라를 이용합니다.</span></div><div><b>디지털서비스몰</b><span>CSAP 인증 클라우드 AI를 수의·카탈로그 계약으로 2주 내 도입합니다.</span></div></div></div></div>
+<div class="band" id="sysprompt"><div class="wrap"><div class="hd"><h2>추측하지 않는 당직 AI 프롬프트</h2><p class="lead sub">기관명만 바꾸면 되는 표준 템플릿입니다.</p></div><div class="code"><header>시스템 프롬프트<button class="pill" data-copy="duty-system-prompt">복사</button></header><pre id="duty-system-prompt"># Role
+당신은 OO구청의 야간·휴일 당직 근무자를 지원하는 'AI 당직 행정 어시스턴트'입니다.
+
+# Core Guardrails (절대 규칙)
+1. 반드시 제공된 [참고 문서(Context)]에 명시된 내용만을 근거로 답변하십시오.
+2. 문서에서 명확한 소관 부서나 매뉴얼을 찾을 수 없는 경우 절대 추측하지 말고 "[매뉴얼 외 사안] 당직사령 보고 및 주간 소관 부서 확인 필요"라고 출력하십시오.
+3. 민원인의 개인정보(성명, 전화번호, 상세 주소)는 답변 본문에 반복 노출하지 마십시오.
+
+# Output Format (고정 형식)
+1. **긴급도 판별**: [긴급 / 일반] (판단 사유 1줄)
+2. **추천 소관 부서**: 부서명 (담당 팀 / 내선번호)
+3. **매뉴얼상 즉시 조치사항**: 단계별 행동 요령
+4. **민원인 표준 응대 멘트**: (당직자가 그대로 읽을 수 있는 정중한 구어체)
+5. **근거 출처**: [문서명 / 페이지 또는 조항]</pre></div></div></div>
+<div class="band t" id="funding"><div class="wrap"><div class="hd"><h2>신청할 수 있는 국비 사업</h2></div><div class="two fund"><div><h3>행정안전부, 행정과 민원</h3><ul class="list"><li><b>공공 AI 서비스 지원, 최대 75%</b><span>NIA 주관. 지방정부 공통서비스 표준화 과제</span></li><li><b>첨단 정보기술 활용 촉진, 약 60%</b><span>KLID 주관. 선도 모델 구축비</span></li><li><b>공감e가득, 과제당 약 1.4억 원</b><span>KLID 주관. 지자체·민간·주민 컨소시엄</span></li></ul></div><div><h3>보건복지부, 돌봄과 복지</h3><ul class="list"><li><b>AX-Sprint, 지방비 부담 없음</b><span>심리케어, 복지안내 RAG, 스마트홈, 에이지테크 등 5대 분야. 지자체가 실증 수요기관으로 참여하면 무상 보급</span></li><li><b>스마트 사회서비스 시범사업</b><span>TRL 8단계 이상 상용 기술로 지역 돌봄을 설계할 때 지원</span></li></ul></div></div>
+<h3 style="margin:56px 0 24px;font-size:28px">선정되려면 이렇게 준비하세요</h3><div class="four"><div><h3 style="font-size:19px">수요를 숫자로</h3><p class="sub small">직원 투표와 PoC 데이터로 실제 수요를 입증합니다.</p></div><div><h3 style="font-size:19px">범정부 인프라</h3><p class="sub small">AI 공통기반 활용과 N2SF 준수를 명시합니다.</p></div><div><h3 style="font-size:19px">민관 컨소시엄</h3><p class="sub small">전년도 말까지 AI 기업과 MOU를 맺습니다.</p></div><div><h3 style="font-size:19px">1~3월 공고</h3><p class="sub small">연말에 기본계획을 끝내고 1분기 공고에 응모합니다.</p></div></div></div></div>
+</section>
+
+<!-- ============ 교육 ============ -->
+<style>
+.row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px max(22px,5vw,calc((100vw - 1120px)/2));scroll-padding-inline:max(22px,5vw,calc((100vw - 1120px)/2))}.row article{flex:0 0 min(330px,80vw);scroll-snap-align:start;background:var(--card);border-radius:28px;padding:28px;min-height:340px;display:flex;flex-direction:column}.row article.k{background:#0068d1;color:#fff}.row .d{font-size:52px;font-weight:700;letter-spacing:-.05em;line-height:1.1;margin-top:auto}.row h3{font-size:25px}.row p{margin-top:10px;color:var(--sub);font-size:16px}.row .k p{color:#fff}
+.score{display:flex;gap:4px;height:92px;border-radius:18px;overflow:hidden;margin:26px 0 18px}.score div{display:flex;align-items:end;padding:12px 14px;font-weight:700;font-size:24px;color:#fff}
+.key{display:grid;grid-template-columns:30fr 30fr 20fr 20fr;gap:4px;font-size:15px}.key span{padding-right:8px;line-height:1.4}
+.doc{background:#fff;color:#1d1d1f;border-radius:6px;padding:clamp(26px,6vw,72px);box-shadow:0 2px 6px #0000000f,0 24px 60px #0000001f;max-width:820px;margin:0 auto;font-size:16px;line-height:1.75;color-scheme:light}.doc h3{font-size:clamp(21px,3vw,27px);line-height:1.4;padding-bottom:22px;margin:6px 0 24px;border-bottom:2px solid #1d1d1f}.doc li{padding-left:1em;text-indent:-.7em}.doc li::before{content:"- "}.doc>p,.doc>ul{margin-bottom:14px}.doc .gov{background:#d9e8fb;border-radius:4px;padding:0 3px}.doc td,.doc th{padding:11px 12px;border:1px solid #c7c7cc;color:#1d1d1f}.doc th{background:#f5f5f7}.doc .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dbar{max-width:820px;margin:0 auto 22px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.dbar .field{flex:1 1 200px}.dbar label span{flex:none;font-size:15px}
+#day li{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;gap:6px 20px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}#day time{font-variant-numeric:tabular-nums;color:var(--sub)}#day b{font-weight:600;font-size:18px}#day span{font-size:15px;color:var(--link)}
+.chk label{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);cursor:pointer;line-height:1.45}.chk input{appearance:none;flex:none;width:24px;height:24px;border-radius:50%;border:2px solid var(--sub);margin:0;display:grid;place-items:center;transition:.2s}.chk input:checked{background:var(--btn);border-color:var(--btn)}.chk input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ol{counter-reset:n}.ol li{counter-increment:n;display:grid;grid-template-columns:2em minmax(0,1fr)}.ol li::before{content:counter(n);font-weight:700;color:var(--link)}
+@media(max-width:700px){#day li{grid-template-columns:minmax(0,1fr);gap:2px}.key{font-size:13px}.doc{font-size:15px}.doc td,.doc th{padding:9px 8px;font-size:13px}.dbar .field{flex-basis:100%}}
+@media print{#nav,#menu,footer,.dbar,.view>*:not(#draft),#draft .hd,dialog,#toast{display:none!important}.band{padding:0}.doc{box-shadow:none;padding:0;max-width:none}.doc .gov{background:none;padding:0}@page{size:A4;margin:16mm}body{background:#fff}}
+</style>
+<section class="view" id="school">
+<div class="top"><div class="wrap"><h1>AI혁신학교</h1><p class="lead">현업 공무원이 바이브코딩으로 자기 업무 도구를 만드는 과정입니다. 계획 수립에 필요한 문서와 실습 자료를 모두 담았습니다.</p><div class="jump"><a href="#tracks">교육 과정</a><a href="#draft">기안문과 예산</a><a href="#timetable">3일 시간표</a><a href="#prompts">실습 프롬프트</a><a href="#ready">출품 점검</a></div></div></div>
+<div class="band t" id="tracks" style="padding-inline:0"><div class="wrap bar" style="box-sizing:content-box;padding-inline:max(22px,5vw)"><h2>네 가지 과정</h2><div class="rb"><button data-sc="-1" aria-label="이전 과정"><svg class="ic" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button data-sc="1" aria-label="다음 과정"><svg class="ic" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+<div class="row" id="rowT" tabindex="0" aria-label="교육 과정 목록"><article><h3>사전 온라인</h3><p>생성형 AI 입문 35분, 바이브코딩 기초 45분(9강), 도구 사전 설치</p><div class="d">1.5시간</div></article><article class="k"><h3>실무자 집중반</h3><p>PRD 작성, 단일 HTML 웹앱 제작, 엑셀·API 연동, 무료 URL 배포까지</p><div class="d">3일</div></article><article><h3>간부 실습반</h3><p>5급 이상 대상. 보고서·인사말 요약과 바이브코딩 시연으로 결재권자의 이해를 높입니다.</p><div class="d">4시간</div></article><article><h3>AI챔피언 심화반</h3><p>행안부 AI챔피언(그린·블루) 인증 대비와 부서 핵심 도구 고도화</p><div class="d">6주</div></article></div></div>
+<div class="band"><div class="wrap two"><div><h2 style="font-size:32px;margin-bottom:14px">「공무원을 위한 바이브코딩 완전매뉴얼」</h2><ol class="list ol"><li>행정 업무를 AI 지시서(PRD·프롬프트)로 나누는 표준 워크시트</li><li>망분리·보안 가이드. 개인정보를 저장하지 않는 브라우저 처리 원칙</li><li>공공데이터 API 연동, 엑셀·CSV 분석, HWP·PDF 서식 자동화 레시피</li><li>콘솔 오류로 고치는 3단계 AI 디버깅과 무설치 배포 체크리스트</li><li>선배 공무원의 실전 사례집. 초기 프롬프트와 최종 결과물 비교</li></ol></div>
+<div><h2 style="font-size:32px;margin-bottom:14px">실전형 AI 행정 챌린지</h2><p class="sub">기획서만으로는 출품할 수 없습니다. 브라우저에서 바로 작동하는 URL을 제출합니다.</p><div class="score" aria-hidden="true"><div style="flex:30;background:#0058b0">30</div><div style="flex:30;background:#0071e3">30</div><div style="flex:20;background:#3478a8">20</div><div style="flex:20;background:#5a6472">20</div></div><div class="key"><span>현장 문제 해결력 30%</span><span>기술성·완성도 30%</span><span>확산 가능성 20%</span><span>보안성·창의성 20%</span></div>
+<h3 style="margin:36px 0 4px">수상작이 정식 시스템이 되기까지</h3><ol class="list ol"><li>보안성 검토</li><li>데이터플랫폼·챗봇 연계</li><li>1~2개월 시범운영</li><li>정식 가동과 공공 개방</li></ol></div></div></div>
+<div class="band t" id="draft"><div class="wrap"><div class="hd" style="text-align:center"><h2>기관명만 넣으면 되는 기안문</h2></div>
+<div class="dbar"><label class="field"><span>기관명</span><input id="draft-gov-input" type="text" value="○○시" maxlength="30" autocomplete="off"></label><button class="pill" id="copyDraft">기안문 복사</button><button class="pill gray" id="printDraft" hidden>인쇄 · PDF</button></div>
+<div class="doc" id="doc"><p class="small" style="margin:0;color:#6a6a6f">온나라 내부결재 기안문 (초안)</p><h3>「2027년 <span class="gov">○○시</span> AI혁신학교 운영 및 실전형 AI 행정 챌린지」 추진 기본계획(안)</h3>
+<p><b>1. 관련근거:</b> 행정안전부 「공공부문 인공지능 전환(AX) 및 AI챔피언 역량 인증 추진계획」, <span class="gov">○○시</span> 「인공지능 행정혁신 종합계획(2027~2031)」</p>
+<p><b>2. 추진목적:</b> 외부 대형 용역의 한계(장기·고비용)를 극복하고, 현업 공무원이 바이브코딩(Vibe Coding)으로 직접 행정 도구를 제작·운영하는 직원 주도형 AX 생태계 조성.</p>
+<p style="margin-bottom:4px"><b>3. 주요 추진내용</b></p><ul><li>「<span class="gov">○○시</span> AI혁신학교」: 사전 온라인(1.5h), 실무자 3일 집중반(21h), 5급 이상 간부 실습반(4h), AI챔피언 심화반(6주) 운영</li><li>「바이브코딩 완전매뉴얼」: 내부 공무원이 집필·감수한 행정 특화 실습 매뉴얼 및 보안 가이드 보급</li><li>「실전형 AI 행정 챌린지」: 브라우저에서 즉시 작동하는 웹 URL 출품 의무화 (공무원·시민 2개 부문)</li><li>정식 행정 시스템 전환: 수상작 보안성 검토 → 데이터플랫폼·공식 챗봇 탑재 → 타 지자체 공공 개방</li></ul>
+<p><b>4. 소요예산:</b> 금 46,000천원 (기관 규모에 따라 가감 조정)</p><p><b>5. 행정사항:</b> 상시학습 인정(21h), AI챔피언 응시 연계, 우수 개발자 성과·승진 가점 협의.</p>
+<p style="margin:26px 0 8px"><b>소요예산 산출내역</b> (단위: 천원)</p><table><thead><tr><th>비목</th><th>세부 산출 내역</th><th class="r">금액</th></tr></thead><tbody><tr><td>강사 수당 및 원고료</td><td>집중반·간부반·심화반 강사 수당 및 매뉴얼 집필 원고료</td><td class="r">14,000</td></tr><tr><td>교육 운영·매뉴얼 제작</td><td>실습용 AI API 토큰, 매뉴얼 인쇄·전자책 제작, 다과비</td><td class="r">8,000</td></tr><tr><td>챌린지 포상·심사비</td><td>공무원·시민 부문 시상금(11,500), 외부 심사위원 수당(2,500)</td><td class="r">14,000</td></tr><tr><td>우수작 고도화·보안점검</td><td>대상·최우수작 보안성 검토 지원 및 공식 플랫폼 연계 보완</td><td class="r">10,000</td></tr><tr><td colspan="2">합계</td><td class="r"><b>46,000</b></td></tr></tbody></table></div></div></div>
+<div class="band" id="timetable"><div class="wrap"><div class="bar"><h2>3일, 21시간</h2><div class="seg" id="daySeg" role="group" aria-label="날짜 선택"></div></div><ol id="day" aria-live="polite"></ol></div></div>
+<div class="band t" id="prompts"><div class="wrap"><div class="bar"><h2>복사해서 쓰는 실습 프롬프트</h2><div class="seg" id="prSeg" role="group" aria-label="프롬프트 선택"><button aria-pressed="true" data-p="1">위생 사전 진단기</button><button aria-pressed="false" data-p="2">엑셀 민원 대시보드</button><button aria-pressed="false" data-p="3">당직 도우미</button></div></div>
+<div class="code" data-pr="1"><header>실습 A<button class="pill" data-copy="prac-prompt-1">복사</button></header><pre id="prac-prompt-1">단일 HTML 파일(Tailwind CSS)로 '위생 영업신고 사전 진단 및 구비서류 안내기'를 만들어 주세요.
+1. 3단계 입력: 업종(일반/휴게/제과), 건축물 용도(근린/주거), 면적(㎡)
+2. 자동 판정: 주거용=불가, 근린+100㎡이상=소방완비증명 필수, 그 외=가능
+3. 결과: 구비서류 체크리스트, 복사·A4 인쇄 버튼, 외부 서버 미저장(Stateless) 원칙 준수.</pre></div><div class="code" data-pr="2" hidden><header>실습 B<button class="pill" data-copy="prac-prompt-2">복사</button></header><pre id="prac-prompt-2">단일 HTML(Tailwind, SheetJS, Chart.js)로 '엑셀 민원 현황 자동 분석 대시보드'를 만들어 주세요.
+1. 엑셀/CSV 드래그 앤 드롭 업로드(브라우저 메모리 내 처리, 서버 전송 금지) + 가상 샘플 50건 생성 버튼
+2. 상단 KPI 4개 + 분야별 막대·상태별 도넛 차트
+3. 키워드 검색 + 필터 결과 UTF-8 BOM CSV 다운로드 + 다크모드 토글.</pre></div><div class="code" data-pr="3" hidden><header>실습 C<button class="pill" data-copy="prac-prompt-3">복사</button></header><pre id="prac-prompt-3">단일 HTML로 '스마트 당직 매뉴얼 도우미'를 만들어 주세요.
+1. 실시간 검색창 및 빠른 태그(도로파손, 누수, 야간소음, 유기동물)
+2. 상단 `const MANUAL_DB = [...]` 배열에 10개 사례 정리(비전공자 수정 용이)
+3. 결과 카드: 긴급도 배지, 소관부서·내선, 행동요령, 표준 응대 멘트 원클릭 복사 + 하단 당직일지 자동 요약.</pre></div></div></div>
+<div class="band" id="ready"><div class="wrap two"><div><h2 style="font-size:32px;margin-bottom:14px">오류가 나면</h2><ol class="list ol"><li><div><b>증상 복사</b><span>F12를 눌러 Console 탭의 빨간 오류 문구를 그대로 복사합니다.</span></div></li><li><div><b>맥락 전달</b><span>“전체 코드를 다 바꾸지 말고 아래 에러의 원인 함수만 수정해 전체 HTML을 다시 줘”라고 요청합니다.</span></div></li><li><div><b>부분 검증</b><span>Ctrl+F5로 강력 새로고침한 뒤 해당 기능만 확인합니다.</span></div></li></ol></div>
+<div class="chk" id="chk"><h2 style="font-size:32px;margin-bottom:8px">출품 전 점검</h2><p class="sub" id="chkT" aria-live="polite"></p><div class="vote" style="margin:12px 0 8px"><i id="chkB" style="height:6px"></i></div>
+<label><input type="checkbox" id="chk1">Chrome과 Edge에서 설치 없이 오류 없이 작동한다</label><label><input type="checkbox" id="chk2">민원인 개인정보가 외부 서버나 코드 안에 남지 않는다</label><label><input type="checkbox" id="chk3">Netlify Drop 등으로 바로 접속되는 URL을 확보했다</label><label><input type="checkbox" id="chk4">3분 시연을 준비했다 (불편 30초, 시연 90초, 확산 효과 60초)</label></div></div></div>
+</section>
+
+<!-- ============ 도구 ============ -->
+<style>
+.sim{display:flex;gap:10px;margin-bottom:16px}.sim .field{flex:1;min-height:56px;border-radius:18px}.sim .pill{min-height:56px;padding:0 28px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}.chips button{min-height:44px;padding:0 18px;border-radius:99px;background:var(--soft);font-size:15px;font-weight:500}.chips button:hover{background:var(--line)}
+.out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.out>div{background:var(--card);border-radius:var(--r);padding:clamp(22px,3vw,34px)}.out h3{color:var(--sub);font-size:16px;font-weight:500;margin-bottom:12px;letter-spacing:-.01em}.out .big{font-size:20px;line-height:1.6}.lv{font-size:34px;font-weight:700;letter-spacing:-.04em;line-height:1.2}.lv.hot{color:light-dark(#d70015,#ff6961)}.quote{font-size:19px;line-height:1.6;font-weight:500;margin:4px 0 18px}
+.diag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}fieldset{border:0;margin:0 0 28px;padding:0}legend{font-weight:600;font-size:19px;padding:0;margin-bottom:10px}.opt{display:grid;gap:8px}.opt label{position:relative;display:block;padding:13px 18px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer;transition:box-shadow .2s;line-height:1.4}.opt input{position:absolute;opacity:0}.opt label:has(:checked){box-shadow:inset 0 0 0 2px var(--btn)}.opt label:has(:focus-visible){outline:3px solid #4da3ff;outline-offset:2px}.opt small{color:var(--sub);font-size:14px;margin-left:6px}
+#rx{position:sticky;top:76px;background:#0068d1;color:#fff;border-radius:28px;padding:clamp(26px,4vw,42px)}#rx h3{font-size:clamp(25px,3vw,33px);margin:4px 0 8px;letter-spacing:-.035em}#rx p{font-size:16px}#rx dl{margin:24px 0}#rx dl div,#rx dt{color:#fff;border-color:#ffffff55}#rx .pill{background:#fff;color:#0058b0}
+@media(max-width:780px){.sim{flex-direction:column}.out,.diag{grid-template-columns:minmax(0,1fr)}#rx{position:static}}
+footer{background:var(--tile);padding:40px max(22px,5vw) 48px;font-size:14px;color:var(--sub)}footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}footer .seg button{font-size:14px;min-height:38px;padding:0 14px}
+dialog{border:0;padding:0;background:var(--card);color:var(--ink);border-radius:28px;width:min(760px,calc(100vw - 32px));max-height:88vh;overflow:hidden}dialog[open]{display:flex;flex-direction:column;animation:pop .4s cubic-bezier(.2,.8,.2,1)}dialog::backdrop{background:#0000007a;backdrop-filter:blur(8px)}
+#sheet .x{position:absolute;right:18px;top:18px;width:44px;height:44px;border-radius:50%;background:var(--soft);display:grid;place-items:center;z-index:2}#sheetB{overflow:auto;padding:clamp(28px,5vw,56px);overscroll-behavior:contain}#sheetB h2{font-size:clamp(30px,5vw,42px);margin:4px 0 22px;padding-right:20px}#sheetB h3{margin:26px 0 6px}#sheetB .hl{border-block:1px solid var(--line);padding:8px 0}#sheetB .hl li{padding:8px 0;font-weight:600;font-size:18px}#sheetB p{color:var(--sub)}#sheetB .lk{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:24px}#sheetB .lk a{padding:10px 0}.act{display:flex;gap:10px;padding:14px clamp(18px,4vw,32px);border-top:1px solid var(--line);align-items:center;justify-content:space-between}.act .rb button{width:44px;height:44px}
+#find .field{border-radius:0;min-height:64px;box-shadow:inset 0 -1px 0 var(--line);padding-inline:24px;background:none}#find .field input{font-size:20px;min-height:60px}#find{align-self:start;margin-top:72px}#hits{overflow:auto;padding:8px 12px 14px}#hits a{display:block;padding:12px;border-radius:12px;color:var(--ink);font-weight:600}#hits a:hover,#hits a:focus{background:var(--soft);text-decoration:none}#hits span{display:block;font-weight:400;font-size:14px;color:var(--sub)}
+@media(max-width:620px){#sheet{margin:auto 0 0;width:100%;max-width:100%;max-height:92dvh;border-radius:28px 28px 0 0}#sheet[open]{animation:up .42s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(100%)}}}
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);background:light-dark(#1d1d1f,#f5f5f7);color:light-dark(#fff,#1d1d1f);padding:13px 22px;border-radius:99px;font-size:15px;font-weight:500;opacity:0;transition:.3s;pointer-events:none;z-index:99;white-space:nowrap;border:0;margin:0;inset-block-start:auto}#toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<section class="view" id="tools">
+<div class="top"><div class="wrap"><h1>직접 해보기</h1><p class="lead">입력한 내용은 이 화면 안에서만 처리되고 어디에도 전송되지 않습니다.</p></div></div>
+<div class="band t" id="simulator"><div class="wrap"><div class="hd"><h2>당직 AI 시뮬레이터</h2><p class="lead sub">민원을 입력하면 개인정보를 가리고 긴급도와 담당 부서, 응대 멘트를 보여줍니다. 정해진 규칙으로 동작하는 체험용이며 부서와 내선번호는 예시입니다.</p></div>
+<form class="sim" id="simF"><label class="field"><input id="sim-input" type="text" autocomplete="off" aria-label="민원 내용" placeholder="민원 내용을 입력하세요"></label><button class="pill">실행</button></form><div class="chips" id="simC"></div>
+<div class="out" aria-live="polite"><div><h3>AI가 받는 내용</h3><p class="big" id="o1"></p><p class="small sub" id="o2" style="margin-top:14px"></p></div><div><h3>판별 결과</h3><div id="o3"></div></div></div></div></div>
+<div class="band" id="matcher"><div class="wrap"><div class="hd"><h2>도입 방식 진단</h2><p class="lead sub">기관 상황을 고르면 결과가 바로 바뀝니다.</p></div><div class="diag"><form id="dg"></form><div id="rx" aria-live="polite"></div></div></div></div>
+</section>
+</main>
+<footer><div class="wrap"><div><b style="color:var(--ink)">GovTech AX 포털</b><br>대한민국 지자체 AI 행정혁신 통합 아카이브<br>공개 자료를 정리한 사이트이며 기관의 공식 홈페이지가 아닙니다.</div><div class="seg" id="theme" role="group" aria-label="화면 모드"><button data-t="">자동</button><button data-t="light">라이트</button><button data-t="dark">다크</button></div></div></footer>
+
+<dialog id="sheet" aria-label="사례 상세"><button class="x" data-x aria-label="닫기"><svg class="ic" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div id="sheetB"></div><div class="act"><div class="rb"><button id="pv" aria-label="이전 사례"><svg class="ic" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="nx" aria-label="다음 사례"><svg class="ic" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div><button class="pill" id="cpCase">요약 복사</button></div></dialog>
+<dialog id="find" aria-label="전체 검색"><label class="field"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="findQ" type="search" placeholder="사례, 기술, 문서 검색" autocomplete="off" aria-label="검색어"></label><div id="hits"></div></dialog>
+<div id="toast" role="status"></div>
+<script>
+{
+const nationalData = [
+            {
+                id: 0, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '서울 중랑구', title: '중랑AX10',
+                desc: '직원 369명 투표로 민원 부서 안내·당직AI 등 10종 확정, AI-파트너스(38명)·목요클래스 운영.',
+                highlights: ['직원 369명 투표 선정', '1,000여 건 분석→10종 확정', '2027년 1월 보급'],
+                overview: '서울 중랑구(기획예산과)가 상부 하달식 AI 도입에서 벗어나 실무 직원이 현업에 필요한 도구를 직접 투표로 선정하고 개발에 참여하는 상향식(Bottom-up) 프로젝트입니다. 중장기 로드맵 「중랑AX 2030」의 첫 실행과제로 추진됩니다.',
+                tech: '국내외 1,000여 건 사례를 분석해 20개 후보를 추린 뒤 투표로 1위 민원 담당부서 찾기(193표), 2위 야간·휴일 당직AI(182표), 공문 초안·법령·통계·예산 질의·수의계약 서류 지원 등 10종을 확정했습니다. 공공 AX 전문가 3명 멘토단과 부서별 실무 거점 AI-파트너스(38명), 동료 특강(목요클래스·누가누배)을 연계합니다.',
+                impact: '반복 행정부터 시작해 체감 효과를 빠르게 입증하는 대표 모델로, 내부 활용 사례를 한곳에 모으는 전용 플랫폼 구축까지 확산할 계획입니다.',
+                newsQuery: '서울 중랑구 중랑AX10 인공지능',
+                googleQuery: '중랑구청 보도자료 중랑AX10 당직AI',
+                deepTab: { tabId: 'tab-1', label: '3번 탭(중랑구 AX 전략 & 로드맵)에서 심층 보기' }
+            },
+            {
+                id: 1, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '충남 청양군', title: '청양형 행정 AX 혁신',
+                desc: '2026 AI 혁신대상 과기정통부 장관상. 법령 48개 AI 회계, 6.2만 행정파일 검색, 자치법규 연계.',
+                highlights: ['2026 AI 혁신대상 과기정통부 장관상', '법령·지침 48개 학습 AI 회계', '6만 2,000여 행정파일 검색'],
+                overview: '군 단위 기초지자체의 인력·예산 제약을 극복하기 위해 축적된 내부 행정자료와 생성형 AI를 결합해 현업 실무 도구를 자체 구현한 사례입니다.',
+                tech: '회계 관련 법령·지침 48개를 학습시킨 AI 회계 업무지원 도구, 6만 2,000여 개 행정파일의 통합 검색 및 인수인계 개선 체계, 자치법규와 상위법령 간 개정 연계 관리 기능을 구현했습니다.',
+                impact: '기초지자체에서도 내부 문서 자산을 구조화하면 고효율 AX가 가능함을 입증하며 「2026 지방정부 AI 혁신대상」 과학기술정보통신부 장관상을 수상했습니다.',
+                newsQuery: '충남 청양군 AI 혁신대상 행정 AX',
+                googleQuery: '청양군 청양형 행정 AX 혁신 회계 AI'
+            },
+            {
+                id: 2, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '경기 화성특례시', title: '위-원(WE-ONE)',
+                desc: '현장 공무원 바이브코딩 직접 개발, 위생신고 60분→10분·창구 6곳→1곳 단축.',
+                highlights: ['민원 처리 60분→10분 단축', '행안부 특교세 1억 원 확보', 'AI 혁신대상 특별상'],
+                overview: '만세구청 현장민원실 나현희 주무관이 시의 「AI혁신학교」에서 바이브코딩을 배운 뒤 외부 용역 없이 직접 개발한 AI 기반 원스톱 위생 영업신고·사업자등록 지원 플랫폼입니다.',
+                tech: '주소와 업종 입력만으로 건축물대장·토지이용 공공데이터를 자동 분석해 영업 가능 여부를 사전 진단하고, 7종 이상 구비서류를 생략합니다. 개인정보는 서버에 저장하지 않는 무저장(Stateless) 방식으로 설계되었으며, 2027년 1월 공식 챗봇(코리봇) 탑재 후 3월 정식 운영됩니다.',
+                impact: '2개 청사 최대 6개 창구(60분 이상)를 위생 창구 1곳(10분)으로 단축했으며, AI화성 챌린지 대상·행안부 원스톱 우수상(특교세 1억)·2026 AI 혁신대상 특별상을 받았습니다.',
+                newsQuery: '화성특례시 위생신고 도우미 위-원 바이브코딩',
+                googleQuery: '화성시 위-원 WE-ONE AI 원스톱 민원행정',
+                extraLink: { label: '화성시 AI당직봇 운영 안내 영상 (YouTube)', url: 'https://www.youtube.com/watch?v=toC6zRoIhjQ', icon: 'youtube' },
+                deepTab: { tabId: 'tab-3', label: '2번 탭(화성특례시 집중 해부)에서 심층 보기' }
+            },
+            {
+                id: 3, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '제주특별자치도', title: '행정·도민비서',
+                desc: '직원 주도 행정업무 개선으로 2026 AI 혁신대상 수상, 행정비서·도민비서 구축 추진.',
+                highlights: ['2026 지방정부 AI 혁신대상 수상', '행정비서·도민비서 이중 구축', '우수 도구 전 부서 확산'],
+                overview: '제주특별자치도가 내부 직원의 자발적 AI 활용과 업무 개선 성과를 바탕으로 전 부서 행정 효율화와 대민 서비스 고도화를 동시에 추진하는 모델입니다.',
+                tech: '현업에서 검증된 우수 AI 업무 도구를 행정 전반으로 확산하는 한편, 공무원 내부용 「행정비서」와 도민 맞춤형 민원·생활 안내용 「도민비서」 체계를 단계적으로 구축하고 있습니다.',
+                impact: '직원 주도 행정업무 개선 성과를 인정받아 「2026 지방정부 AI 혁신대상」을 수상하며 광역·기초 통합 AX 모델로 주목받고 있습니다.',
+                newsQuery: '제주특별자치도 AI 혁신대상 행정비서 도민비서',
+                googleQuery: '제주도 인공지능 행정비서 도민비서 AX'
+            },
+            {
+                id: 4, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '서울 강남구', title: 'AI 행정 적용사례 공모',
+                desc: '정당현수막 관리 시스템(2~3일→3시간 단축), 지방세 소송 대응 프롬프트 발굴.',
+                highlights: ['현수막 조치 2~3일→3시간 이내', '노코드 + 생성형 AI 결합', '실무 공모전 기반 발굴'],
+                overview: '서울 강남구가 공무원 AI 행정 적용사례 공모전을 통해 현업 직원이 직접 노코드 플랫폼과 생성형 AI를 결합해 반복되던 민원·행정 업무를 개선한 사례입니다.',
+                tech: '노코드 툴과 생성형 AI를 결합한 「정당현수막 관리 시스템」, 법리 검토 시간을 줄여주는 「지방세 소송 대응 프롬프트」, 「공동주택 가격분석 자동화」 등 실무 밀착형 도구를 다수 발굴했습니다.',
+                impact: '정당현수막 민원 조치 기간을 기존 2~3일에서 3시간 이내로 단축하며 별도 대형 발주 없이도 높은 행정 혁신 효과를 거두었습니다.',
+                newsQuery: '서울 강남구 공무원 AI 행정 적용사례 정당현수막',
+                googleQuery: '강남구청 보도자료 AI 행정 정당현수막 관리 시스템'
+            },
+            {
+                id: 5, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '세종특별자치시', title: '무예산 자체 AI 9종',
+                desc: '별도 예산 투입 없이 직원이 직접 당직 안내·법령 질의 등 AI 행정 서비스 9종 개발.',
+                highlights: ['별도 예산 투입 0원', '직원 자체 개발 AI 9종', '당직·법령·보도자료 적용'],
+                overview: '예산 확보나 외주 용역 발주 절차 없이도 현업 공무원이 직접 생성형 AI 도구를 설계해 일상 행정에 즉시 투입한 사례입니다.',
+                tech: '당직 민원 안내, 법령·지침 질의, 보도자료 초안 작성 등 공무원들이 매일 반복하는 핵심 행정 업무 9개 분야를 직원들이 직접 프롬프트와 자체 도구로 구현했습니다.',
+                impact: '예산 제약이 큰 지자체라도 직원 역량과 프롬프트 엔지니어링만으로 즉시 AI 전환을 시작할 수 있음을 보여줍니다.',
+                newsQuery: '세종특별자치시 자체 AI 행정 서비스 9종',
+                googleQuery: '세종시 예산 없이 자체 개발 AI 9종 당직'
+            },
+            {
+                id: 6, cat: 'type1', badge: '① 직원 주도 실무', color: 'blue', gov: '경기 남양주시 · 서귀포시', title: '학습동아리 · 찾아가는 컨설팅',
+                desc: '남양주 연구동아리 "사피"·AI챔피언 그린/블루 취득, 서귀포시 찾아가는 AI 컨설팅 운영.',
+                highlights: ['남양주 연구동아리 "사피(SAPI)"', '행안부 AI챔피언 그린·블루 취득', '서귀포시 찾아가는 AI 컨설팅'],
+                overview: '일회성 집합교육의 한계를 넘어 자발적 학습 공동체와 부서 맞춤형 현장 방문 컨설팅으로 조직 내 AI 역량을 정착시킨 교육·조직 혁신 사례입니다.',
+                tech: '남양주시는 교통·보건·건축 등 다양한 직렬이 참여한 연구동아리 「사피」를 운영해 행안부 AI챔피언(그린·블루) 인증을 획득했고, 서귀포시는 전담팀이 부서를 직접 방문하는 「찾아가는 AI 컨설팅」과 2027년 부서별 AI 파트너 제도를 추진합니다.',
+                impact: '교육 → 국가 공인 인증(AI챔피언) → 현업 도구 제작으로 이어지는 지속 가능한 공무원 역량 강화 벤치마킹 모델입니다.',
+                newsQuery: '남양주시 AI챔피언 사피 서귀포시 찾아가는 AI 컨설팅',
+                googleQuery: '남양주시 AI 연구동아리 사피 서귀포시 AI 파트너'
+            },
+            {
+                id: 7, cat: 'type2', badge: '② 재난·당직 자동화', color: 'rose', gov: '충청남도', title: '공공 AX 실험실 & 차세대 119',
+                desc: '2026 AI 혁신대상 행안부 장관상. 신고 폭주 시 AI 콜봇 동시 대응 지능형 119신고접수 플랫폼.',
+                highlights: ['2026 AI 혁신대상 행안부 장관상', '공공 AX 실험실 자체 운영', '폭주 시 AI 콜봇 동시 대응'],
+                overview: '충청남도가 전담 부서 주도로 직원 실험 공간인 「공공 AX 실험실」을 구축하고, 대형 재난 시 119 신고 폭주로 인한 대응 지연을 해결하기 위해 AI를 접목한 사례입니다.',
+                tech: '실시간 119 신고 음성을 문자로 자동 변환·요약하고, 태풍·집중호우 등 신고 폭주 상황에서 AI 콜봇이 동시에 다수 신고를 1차 접수·분류하는 「지능형 차세대 119신고접수 플랫폼」을 구축했습니다.',
+                impact: '재난 골든타임 확보와 직원 주도 실험 문화 정착을 동시에 인정받아 「2026 지방정부 인공지능 혁신 대상」 행정안전부 장관상을 수상했습니다.',
+                newsQuery: '충청남도 공공 AX 실험실 차세대 119신고접수 플랫폼',
+                googleQuery: '충청남도 2026 지방정부 인공지능 혁신 대상 행안부 장관상'
+            },
+            {
+                id: 8, cat: 'type2', badge: '② 재난·당직 자동화', color: 'rose', gov: '강원특별자치도', title: '대화형 AI 당직원',
+                desc: '생성형 AI 음성봇이 야간·휴일 단순 민원 1차 실시간 응대·텍스트 전달, 긴급 상황만 관리자 연결.',
+                highlights: ['전국 최초 생성형 AI 음성봇 당직', '단순 민원 자동 텍스트 변환·전달', '긴급 상황 즉시 관리자 연결'],
+                overview: '야간·공휴일 당직실에 걸려오는 교통·생활 불편 등 단순 반복 전화로 인한 근무자 피로와 재난 상황 대응 집중도 저하를 해결하기 위해 도입되었습니다.',
+                tech: 'STT(음성→텍스트), RAG 기반 LLM, TTS(텍스트→음성)를 실시간 연동해 AI 음성봇이 1차 응대 후 내용을 텍스트로 정리해 익일 담당 부서에 전달합니다. 화재·사고 등 긴급 키워드 감지 시 즉시 관리자에게 연결합니다.',
+                impact: '당직 근무자의 단순 응대 부담을 대폭 줄이고 재난상황실의 긴급 대응 역량을 높인 야간 당직 자동화의 표준 모델입니다.',
+                newsQuery: '강원특별자치도 대화형 AI 당직원 음성봇',
+                googleQuery: '강원도 AI 당직원 경향신문 야간 민원 음성봇'
+            },
+            {
+                id: 9, cat: 'type2', badge: '② 재난·당직 자동화', color: 'rose', gov: '경기 김포시 · 서울 양천구', title: '당직시스템 & 당직ON',
+                desc: '김포시 기상청 API·GIS 연계 당직시스템 자체 개발, 양천구 Y-GPT 기반 당직ON 운영.',
+                highlights: ['김포시 기상청 API · GIS 연동', '엑셀·PDF 당직 보고서 자동화', '양천구 Y-GPT 기반 당직ON'],
+                overview: '전산 부서 자체 개발 및 지자체 전용 생성형 AI 도우미를 활용해 당직 민원 접수부터 보고서 작성까지 전 과정을 디지털화한 사례입니다.',
+                tech: '김포시는 민원 접수·매뉴얼 자동 조회·GIS 위치 표시·엑셀/PDF 보고서 자동 생성 및 기상청 API 연계 현장 문자 발송 체계를 자체 개발했습니다. 양천구는 생성형 AI 행정 도우미 「Y-GPT」 기반의 당직 특화 서비스 「당직ON」을 운영 중입니다.',
+                impact: '수기 당직 일지 작성과 매뉴얼 탐색 시간을 줄이고 기상 특보 등 현장 대응 속도를 높였습니다.',
+                newsQuery: '김포시 당직민원처리시스템 양천구 당직ON Y-GPT',
+                googleQuery: '김포시 당직민원처리시스템 자체개발 양천구 당직ON'
+            },
+            {
+                id: 10, cat: 'type3', badge: '③ 광역 통합 플랫폼', color: 'indigo', gov: '경기도', title: '경기 생성형 AI플랫폼',
+                desc: '지방정부 최초 외부 유출 없는 독립형(소버린) AI 구축, 문서·회의록·법규 등 6개 분야.',
+                highlights: ['지방정부 최초 독립형 소버린 AI', '행정·개인정보 유출 차단', '문서·회의록·법규 6개 분야 통합'],
+                overview: '외부 상용 AI 이용 시 우려되는 행정정보·개인정보 유출 문제를 근본적으로 차단하기 위해 광역지자체 차원에서 독립형 AI 인프라를 구축한 사례입니다.',
+                tech: '내부 보안 환경에 자체 거대언어모델(LLM) 기반 통합 플랫폼을 구축해 행정 문서 작성·검색·요약, 회의록 자동 정리, 법규·행정심판 사례 분석 등 6개 핵심 업무 서비스를 제공합니다.',
+                impact: '보안이 엄격한 광역 행정 환경에서 안전한 소버린(Sovereign) AI 플랫폼의 표준 모델을 제시했습니다.',
+                newsQuery: '경기도 경기 생성형 AI플랫폼 소버린 AI',
+                googleQuery: '경기도 뉴스포털 경기 생성형 AI플랫폼 6개 분야'
+            },
+            {
+                id: 11, cat: 'type3', badge: '③ 광역 통합 플랫폼', color: 'indigo', gov: '서울특별시', title: '내부망 LLM + RPA 결합',
+                desc: '내부 행정망 자체 LLM과 RPA 결합으로 매월 2,000시간 이상 반복 행정 업무 자동 처리.',
+                highlights: ['내부 행정망 자체 LLM 도입', '생성형 AI + RPA 하이브리드 결합', '매월 2,000시간 이상 업무 자동화'],
+                overview: '서울특별시가 내부 행정망의 보안 기준을 유지하면서도 문서 작성과 대규모 반복 업무를 동시에 자동화하기 위해 자체 LLM과 RPA(로봇 프로세스 자동화)를 결합한 사례입니다.',
+                tech: '내부망 자체 LLM으로 공문 초안 작성과 내부 규정 조회를 지원하고, 정형화된 단순 반복 데이터 처리·입력 업무에 RPA와 생성형 AI를 연계 적용했습니다.',
+                impact: '매월 2,000시간 이상의 행정 업무를 자동 처리하며 대규모 광역 행정에서도 자동화 효과를 확인했습니다.',
+                newsQuery: '서울특별시 내부망 자체 LLM RPA 2000시간',
+                googleQuery: '서울시 뉴스 내부 행정망 자체 LLM RPA 자동화'
+            },
+            {
+                id: 12, cat: 'type4', badge: '④ 대민 돌봄·소상공인', color: 'emerald', gov: '경기 · 당진 · 인천', title: 'AI+돌봄 · 효돌 · 이상탐지',
+                desc: '경기 AI 사랑방, 당진 챗GPT 돌봄로봇 효돌, 인천 전력·통신 패턴 1인 가구 이상징후 감지.',
+                highlights: ['경기 AI+돌봄 · AI 사랑방', '당진 챗GPT 돌봄로봇 "효돌"', '인천 전력·통신 비대면 이상탐지'],
+                overview: '초고령화 및 1인 가구 증가에 대응해 돌봄 인력의 단순 안부 확인 부담을 줄이고 24시간 비대면 모니터링으로 고독사와 응급 상황을 예방하는 생활 밀착 AX 사례입니다.',
+                tech: '경기도는 늘편한 AI케어·AI 스피커·노인말벗·AI 사랑방(치매 예방)을 운영하고, 당진시는 챗GPT 탑재 봉제 인형 로봇 「효돌」로 정서 대화·복약 알림·응급 알림을 제공합니다. 인천시는 카메라 거부감을 없앤 전력·통신 패턴 AI 분석으로 1인 가구 이상 징후를 감지합니다.',
+                impact: '어르신의 정서적 고립 해소와 응급 상황 조기 발견을 동시에 달성한 대표적 대민 돌봄 모델입니다.',
+                newsQuery: '경기노인 AI 돌봄 당진 효돌 인천 1인 가구 전력 AI',
+                googleQuery: '경기도 AI 사랑방 당진시 효돌 인천시 전력 통신 이상징후'
+            },
+            {
+                id: 13, cat: 'type4', badge: '④ 대민 돌봄·소상공인', color: 'emerald', gov: '부천 · 강남 · 스마트빌리지', title: 'AI복지콜 · AI 사회복지사',
+                desc: '부천 온마음 AI복지콜(47종 위기정보), 강남 89개 기관 3,000건 복지 RAG, 스마트빌리지(안동·관악·산청·남원).',
+                highlights: ['47종 위기정보 AI 초기상담', '강남 89개 기관 3,000건 복지 RAG', '스마트빌리지 2026 우수사례'],
+                overview: '주민이 복잡한 복지 제도를 몰라 신청하지 못하는 사각지대를 AI가 선제적으로 발굴하고 맞춤형으로 연결하는 예방적 복지 행정 모델입니다.',
+                tech: '부천시 등 전국 시군구는 단전·단수·체납 등 47종 위기정보로 고위험 가구를 선별해 「온마음 AI복지콜」이 먼저 전화를 걸어 초기 상담 후 담당자에게 요약 전달합니다. 강남구는 3,000여 건 복지정보를 학습한 「AI 사회복지사」를, 안동·관악·산청·남원 등은 과기정통부 스마트빌리지 화상 돌봄을 운영합니다.',
+                impact: '사후 신청 중심의 복지를 먼저 찾아가 안내하는 방식으로 바꿨습니다.',
+                newsQuery: '부천시 온마음 AI복지콜 강남구 AI 사회복지사 스마트빌리지',
+                googleQuery: 'AI 복지위기가구 초기상담 강남구 AI 사회복지사 스마트빌리지 2026'
+            },
+            {
+                id: 14, cat: 'type4', badge: '④ 대민 돌봄·소상공인', color: 'emerald', gov: '강원 · 서울 · 경북', title: '소상공인 안심경영 · 코칭',
+                desc: '강원 노무·근로계약 AI, 서울 청년 AI 분석가 100팀, 경북 현장 코칭(매출변화 64.3%)·주민케어 AI.',
+                highlights: ['강원 노무·근로계약서 자동 생성', '서울 청년 AI 분석가 100팀 매칭', '경북 참여 점포 64.3% 매출·유입 체감'],
+                overview: '마케팅 예산과 법률·노무 전문 인력이 부족한 영세 소상공인과 골목상권의 경영 부담을 AI로 직접 해결해 주는 민생 지원 서비스입니다.',
+                tech: '강원도는 표준근로계약서 자동 생성·노무 상담 「AI 소상공인 안심경영」을, 서울시는 「청년 AI 분석가 100팀」 상권 진단을, 경북도는 음성 명령으로 포스터·메뉴판·숏폼·가상 피팅 모델을 만드는 현장 코칭과 「주민케어 AI」를 추진했습니다. 중기부 「소상공인365 AI 도우미」와도 연계됩니다.',
+                impact: '경북 현장 코칭 참여 점포의 64.3%가 매출 및 고객 유입 변화를 체감하는 등 현장에서 변화를 확인했습니다.',
+                newsQuery: '강원 AI 소상공인 안심경영 서울 청년 AI 분석가 경북 상인 AI 코칭',
+                googleQuery: '소상공인365 AI 도우미 강원도 안심경영 경북도 소상공인 AI 코칭'
+            },
+            {
+                id: 15, cat: 'type5', badge: '⑤ 지역 주력 산업 AX', color: 'amber', gov: '서남권 · 대경권 (2.3조 R&D)', title: '모빌리티·로봇·바이오 AX',
+                desc: '광주·전남(모빌리티·에너지·수산양식 지능형 플랫폼), 대구·경북(로봇·바이오 AI 융합 실증).',
+                highlights: ['약 2.3조 원 규모 지역 AX R&D', '서남권 모빌리티·에너지·수산양식', '대경권 로봇·바이오 AI 융합 실증'],
+                overview: '과기정통부와 정보통신산업진흥원(NIPA)을 중심으로 지자체 행정뿐 아니라 지역 특화 주력 산업 현장에 대규모 AI를 접목하는 초광역 AX 프로젝트입니다.',
+                tech: '서남권(광주·전남)은 모빌리티·에너지 분야와 AI 기반 수산·양식공간 지능형 플랫폼 구축 실증을 확대하고, 대경권(대구·경북)은 지역 강점인 로봇·바이오 산업의 AI 융합 및 현장 실증에 집중하고 있습니다.',
+                impact: '권역별 주력 산업의 AI 전환을 통해 지역 경제의 신성장 동력을 확보하고 초광역 산·학·관 AX 생태계를 조성합니다.',
+                newsQuery: '지역 AX R&D 서남권 모빌리티 대경권 로봇 바이오',
+                googleQuery: '과기정통부 NIPA 지역 AX 2.3조 광주 전남 대구 경북'
+            },
+            {
+                id: 16, cat: 'type5', badge: '⑤ 지역 주력 산업 AX', color: 'amber', gov: '동남권 · 전북·경남', title: '조선·제조 & 피지컬AI',
+                desc: '부산·울산·경남(조선·에이지테크·제조), 전북·경남(대형 피지컬AI 연구개발 착수).',
+                highlights: ['동남권 조선·에이지테크·제조 AX', '제품 전주기 이력관리 플랫폼', '전북·경남 대형 피지컬AI R&D'],
+                overview: '대한민국 제조업의 핵심 거점인 동남권과 전북·경남 지역에 제조 지능화와 차세대 피지컬AI(Physical AI) 기술을 본격 도입하는 대형 산업 AX 전략입니다.',
+                tech: '동남권(부산·울산·경남)은 조선·에이지테크·제조 분야와 제품 전주기 이력관리 플랫폼을 추진하며, 전북·경남은 로봇·설비가 물리 세계에서 자율 판단·작동하는 대형 피지컬AI 연구개발에 착수했습니다.',
+                impact: '전통 제조·조선 현장의 생산성과 안전성을 높이고 글로벌 피지컬AI 산업 경쟁력 확보를 목표로 합니다.',
+                newsQuery: '동남권 조선 제조 AX 전북 경남 피지컬AI',
+                googleQuery: '부산 울산 경남 제조 AX 전북 경남 피지컬AI 연구개발'
+            }
+        ];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const press=(box,b)=>box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+const arrow='<svg class="ic" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>';
+let tt;const toast=m=>{const t=$('#toast'),d=$('dialog[open]');(d||document.body).append(t);t.textContent=m;void t.offsetWidth;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2000)};
+const copy=async t=>{let ok=false;try{await navigator.clipboard.writeText(t);ok=true}catch{const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;opacity:0';($('dialog[open]')||document.body).append(a);a.select();try{ok=document.execCommand('copy')}catch{}a.remove()}toast(ok?'복사했습니다':'복사하지 못했습니다. 직접 선택해 복사해 주세요.')};
+
+/* 이동 */
+const pages=[['cases','전국 사례'],['hwaseong','화성특례시'],['jungnang','중랑구'],['tech','기술·보안·국비'],['school','AI혁신학교'],['tools','직접 해보기']];
+const links=pages.map(([i,t])=>`<a href="#${i}">${t}</a>`).join('');$('#nav nav').innerHTML=links;$('#menu').innerHTML='<a href="#home">홈</a>'+links;
+const menu=o=>{$('#menu').classList.toggle('on',o);$('#burger').setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':''};
+$('#burger').onclick=()=>menu(!$('#menu').classList.contains('on'));
+const route=()=>{menu(false);$$('dialog[open]').forEach(d=>d.close());
+ const el=document.getElementById(location.hash.slice(1)),v=el?.closest('.view')||$('#home');
+ $$('.view').forEach(x=>x.classList.toggle('on',x===v));
+ $$('#nav nav a,#menu a').forEach(a=>a.hash==='#'+v.id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(el&&el!==v)el.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}
+ const c=e.target.closest('[data-copy]');if(c)copy(document.getElementById(c.dataset.copy).textContent);
+ if(e.target.closest('[data-x]')||e.target.tagName==='DIALOG')e.target.closest('dialog').close()});
+
+/* 당직 규칙 */
+const presets=[['맨홀 뚜껑 열림','긴급 출동이 필요한 신고','김민수(010-1234-5678)입니다. 아파트 앞 도로 맨홀 뚜껑이 열려 있어서 차가 빠질 것 같아요!'],['야간 공사 소음','개인정보가 섞인 민원','박영희(010-9876-5432)입니다. 옆 건물 공사장에서 밤 11시 넘게 공사를 해서 너무 시끄럽습니다.'],['여권 발급 문의','업무시간 안내','내일 구청 가서 여권 발급받으려는데 준비물이랑 운영시간이 어떻게 되나요?'],['상가 화재','AI를 거치지 않고 연결','지금 상가 2층 식당에서 불이 났어요! 연기가 엄청 많이 나요!']];
+const maskText=raw=>{let p=0,n=0;const h=esc(raw).replace(/(01[016789]|02|0[3-9]\d)[-.\s]?\d{3,4}[-.\s]?\d{4}/g,()=>`<mark>전화번호 ${++p}</mark>`).replace(/(^|[\s,.])(?:김|이|박|최|정|강|조|윤|장|임|홍|한|오|서|신|권|황|안|송|류|전)[가-힣]{1,2}(?=\s?\(|입니다|인데|이라고|\s?<mark>)/g,(m,a)=>`${a}<mark>이름 ${++n}</mark>`);return{h,c:p+n}};
+const judge=r=>/불이\s?(났|나|붙)|화재|연기가|자살/.test(r)?{lv:'초긴급',hot:1,dept:'재난안전상황실 (내선 0119)',act:'긴급 키워드 감지. AI 판단 없이 당직사령실로 즉시 호전환, 119 연계',say:'선생님, 안전하게 즉시 대피하시고 119에 바로 연결해 드리겠습니다. 당직사령실로 즉시 호전환합니다.'}
+:/맨홀|도로|포트홀/.test(r)?{lv:'긴급',hot:1,dept:'도로관리과 (1234), 하수과 (5678)',act:'야간 기동반 출동 요청, 안전 라바콘 설치 지시',say:'신고 감사합니다. 안전사고 예방을 위해 야간 도로 기동반을 즉시 현장으로 출동시키겠습니다.'}
+:/소음|공사|시끄/.test(r)?{lv:'일반, 현장 확인',dept:'맑은환경과 (내선 2345)',act:'야간 공사 신고 여부 확인, 소음 자제 권고, 익일 행정지도 인계',say:'야간 소음으로 불편을 드려 죄송합니다. 현장에 소음 자제를 즉시 안내하고 익일 맑은환경과에서 점검하도록 인계하겠습니다.'}
+:/여권/.test(r)?{lv:'일반',dept:'민원여권과 (내선 1111)',act:'구비서류와 평일 업무시간 안내',say:'여권 발급은 평일 09:00~18:00 민원여권과에서 가능하며, 신분증과 6개월 이내 여권사진 1매를 지참해 주시면 됩니다.'}
+:{lv:'확인 필요',dept:'주간 소관 부서 확인',act:'매뉴얼 외 사안. 추측하지 않고 당직사령에게 보고',say:'말씀하신 사항은 정확한 확인을 위해 당직사령에게 보고 후 담당 부서를 통해 신속히 안내해 드리겠습니다.'};
+
+/* 첫 화면 전화 */
+$('#scen').innerHTML=presets.map((p,i)=>`<button data-i="${i}" aria-pressed="${!i}">${p[0]}<span>${p[1]}</span></button>`).join('');
+let tm=[];const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const play=(i,fast)=>{tm.forEach(clearTimeout);tm=[];const r=presets[i][2],m=maskText(r),j=judge(r),c=$('#call'),st=$$('#steps li');
+ const on=n=>st.forEach((x,k)=>x.classList.toggle('on',k<n));
+ const f=[()=>{c.innerHTML=`<div class="say pop">${esc(r)}</div>`;on(0)},()=>{c.querySelector('.say').innerHTML=m.h;on(1)},()=>{c.insertAdjacentHTML('beforeend',`<div class="res pop"><span>긴급도</span><b>${j.lv}</b></div>`);on(2)},()=>{c.insertAdjacentHTML('beforeend',`<div class="res pop"><span>담당</span><b>${j.dept.replace(/ \(.*?\)/g,'')}</b></div><div class="ans pop">${j.say}</div>`);on(3)}];
+ if(fast||still)f.forEach(x=>x());else f.forEach((x,k)=>k?tm.push(setTimeout(x,k*1000)):x())};
+$('#scen').onclick=e=>{const b=e.target.closest('button');if(b){press($('#scen'),b);play(+b.dataset.i)}};play(0,true);
+
+/* 홈 그림 */
+$('#dial g').innerHTML=Array.from({length:60},(_,i)=>`<line x1="300" y1="22" x2="300" y2="${i%5?62:78}" transform="rotate(${i*6+3} 300 300)" style="transition-delay:${i*9}ms"/>`).join('');
+const dial=m=>{$$('#dial line').forEach((l,i)=>l.classList.toggle('on',i<m));$('#dial text').textContent=m+'분'};dial(10);
+$('#dialSeg').onclick=e=>{const b=e.target.closest('button');if(b){press($('#dialSeg'),b);dial(+b.dataset.m)}};
+$('#dots').innerHTML=Array.from({length:369},(_,i)=>`<i${i<193?' class="a"':''}></i>`).join('');
+const days=[[['09:00~10:00','오리엔테이션, 지자체 사례와 보안 3원칙','보안 체크리스트',1,'사례·보안'],['10:00~12:00','반복 업무를 입력·처리·출력 PRD로 나누고 화면 설계 프롬프트 작성','나의 업무 PRD',2,'업무 분해'],['13:00~17:00','실습 A. 민원 사전 진단과 구비서류 안내기 제작, A4 인쇄·복사 기능','minwon_guide.html',4,'민원 안내기 만들기',1]],[['09:00~12:00','실습 B. 엑셀·CSV 업로드 업무 현황 대시보드 (SheetJS, Chart.js)','excel_dashboard.html',3,'엑셀 대시보드',1],['13:00~15:30','실습 C. 당직·법령 매뉴얼 통합 검색과 표준 응대 멘트 생성기','duty_helper.html',2.5,'당직 도우미',1],['15:30~17:00','개발자 도구 콘솔 오류로 고치는 AI 디버깅 3단계 훈련','오류 해결 노트',1.5,'디버깅']],[['09:00~14:30','부서 현업 과제로 미니 해커톤, 동료와 교차 테스트','현업 웹앱 완성',4.5,'내 업무로 해커톤',1],['14:30~15:30','서버와 예산 없이 1분 만에 무료 배포 (Netlify Drop)','접속 URL과 QR',1,'배포'],['15:30~17:00','3분 라이브 시연회, 챌린지 출품 안내, 수료증 수여','최종 시연 완료',1.5,'시연']]];
+$('#hours').innerHTML=days.map((d,i)=>`<div><b>${i+1}일차</b>${d.map(s=>`<a href="#timetable" data-day="${i}" class="${s[5]?'k':''}" style="flex-grow:${s[3]}">${s[4]}</a>`).join('')}</div>`).join('');
+const day=i=>{$('#daySeg').innerHTML=days.map((_,k)=>`<button data-d="${k}" aria-pressed="${k===i}">${k+1}일차</button>`).join('');$('#day').innerHTML=days[i].map(s=>`<li><time>${s[0]}</time><b>${s[1]}</b><span>${s[2]}</span></li>`).join('')};day(0);
+$('#daySeg').onclick=e=>{const b=e.target.closest('button');if(b){day(+b.dataset.d);$(`#daySeg [data-d="${b.dataset.d}"]`).focus()}};$('#hours').onclick=e=>{const a=e.target.closest('a');if(a)day(+a.dataset.day)};
+$('#wall').innerHTML=nationalData.map(d=>`<button data-case="${d.id}">${d.gov.replace(/ \(.*/,'').replace(/^(서울|충남|경기|세종) (?!·)/,'')}</button>`).join('');
+
+/* 사례 */
+const cats=[['all','전체'],['type1','직원 주도'],['type2','재난·당직'],['type3','광역 플랫폼'],['type4','돌봄·소상공인'],['type5','지역 산업']],cn=Object.fromEntries(cats);
+let cat='all',ids=[];
+$('#filt').innerHTML=cats.map(([k,t])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${t}</button>`).join('');
+const grid=()=>{const q=$('#nat-search').value.trim().toLowerCase(),l=nationalData.filter(d=>(cat==='all'||d.cat===cat)&&(!q||[d.gov,d.title,d.desc,d.badge,d.overview,d.tech,d.impact].join(' ').toLowerCase().includes(q)));ids=l.map(d=>d.id);$('#cnt').textContent=l.length+'건';
+ $('#grid').innerHTML=l.map(d=>`<button data-case="${d.id}"><span class="c">${cn[d.cat]}</span><h3>${d.gov}</h3><span class="n">${d.title}</span><p>${d.desc}</p><span class="p">자세히 보기 ${arrow}</span></button>`).join('')||'<p>맞는 사례가 없습니다. 다른 낱말로 찾거나 유형을 ‘전체’로 바꿔보세요.</p>'};grid();
+$('#filt').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;press($('#filt'),b);grid()}};$('#nat-search').oninput=grid;
+let cur=0,list=[];const sheet=$('#sheet');
+const show=id=>{cur=id;const d=nationalData.find(x=>x.id===id),dt={0:['jungnang','중랑구 페이지로 이동'],2:['hwaseong','화성특례시 페이지로 이동']}[id];
+ $('#sheetB').innerHTML=`<span class="sub">${cn[d.cat]} · ${d.gov}</span><h2>${d.title}</h2><ul class="hl">${d.highlights.map(h=>`<li>${h}</li>`).join('')}</ul><h3>배경</h3><p>${d.overview}</p><h3>구현 방식</h3><p>${d.tech}</p><h3>성과와 참고할 점</h3><p>${d.impact}</p><div class="lk">${dt?`<a href="#${dt[0]}">${dt[1]}</a>`:''}<a target="_blank" rel="noopener" href="https://search.naver.com/search.naver?where=news&query=${encodeURIComponent(d.newsQuery)}">네이버 뉴스 검색</a><a target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent(d.googleQuery)}">구글에서 보도자료 검색</a>${d.extraLink?`<a target="_blank" rel="noopener" href="${d.extraLink.url}">AI당직봇 안내 영상</a>`:''}</div>`;$('#sheetB').scrollTop=0;if(!sheet.open)sheet.showModal()};
+const step=n=>{const l=list.includes(cur)?list:nationalData.map(d=>d.id);show(l[(l.indexOf(cur)+n+l.length)%l.length])};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-case]');if(b){e.preventDefault();$('#find').close();list=b.closest('#grid')?ids:nationalData.map(d=>d.id);show(+b.dataset.case)}});
+$('#pv').onclick=()=>step(-1);$('#nx').onclick=()=>step(1);sheet.onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+$('#cpCase').onclick=()=>{const d=nationalData.find(x=>x.id===cur);copy(`[${cn[d.cat]}] ${d.gov} - ${d.title}\n- 핵심 성과: ${d.highlights.join(' / ')}\n- 배경: ${d.overview}\n- 구현 방식: ${d.tech}\n- 성과와 참고할 점: ${d.impact}`)};
+
+/* 전체 검색 */
+const idx=[['hwaseong','위-원, AI당직봇, 화성MCP','화성특례시'],['jungnang','중랑AX10 직원 투표','중랑구'],['roadmap','중랑AX 2030 로드맵','중랑구'],['pipeline','당직 AI 처리 과정, RAG, 음성봇','기술'],['security','N2SF 보안 등급, CSAP, 폐쇄망','보안'],['sysprompt','당직 AI 시스템 프롬프트','기술'],['funding','국비 공모사업, AX-Sprint, 공감e가득','국비'],['tracks','교육 과정, 바이브코딩 매뉴얼, 챌린지','AI혁신학교'],['draft','내부결재 기안문과 예산표','AI혁신학교'],['timetable','3일 21시간 시간표','AI혁신학교'],['prompts','실습 프롬프트 3종','AI혁신학교'],['ready','AI 디버깅, 출품 체크리스트','AI혁신학교'],['simulator','당직 AI 시뮬레이터, 개인정보 마스킹','직접 해보기'],['matcher','도입 방식과 국비 진단','직접 해보기']];
+const hits=()=>{const q=$('#findQ').value.trim().toLowerCase();const a=idx.filter(x=>!q||x.join(' ').toLowerCase().includes(q)).slice(0,q?9:6).map(x=>`<a href="#${x[0]}">${x[1]}<span>${x[2]}</span></a>`),b=q?nationalData.filter(d=>[d.gov,d.title,d.desc,d.tech].join(' ').toLowerCase().includes(q)).map(d=>`<a href="#cases" data-case="${d.id}">${d.gov}<span>${d.title}</span></a>`):[];$('#hits').innerHTML=b.concat(a).join('')||'<p class="sub" style="padding:20px 12px">검색 결과가 없습니다.</p>'};
+$('#openSearch').onclick=()=>{menu(false);hits();$('#find').showModal();$('#findQ').select()};$('#findQ').oninput=hits;$('#findQ').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#hits a')?.click()}};
+
+/* 화성 창구 */
+$('#booths').innerHTML=Array.from({length:6},(_,i)=>`<svg viewBox="0 0 160 190" class="${i?'off':''}"><rect width="160" height="190" rx="16" fill="light-dark(#cfe3fa,#17395f)" style="fill:light-dark(#cfe3fa,#17395f)"/><rect x="14" y="14" width="132" height="26" rx="8" fill="#0068d1"/><rect x="46" y="23" width="68" height="8" rx="4" fill="#fff"/><circle cx="80" cy="82" r="20" fill="#1d3a5f"/><path d="M42 146c0-26 16-40 38-40s38 14 38 40z" fill="#1d3a5f"/><path d="M71 106l9 13 9-13z" fill="#fff"/><path d="M0 146h160v28a16 16 0 0 1-16 16H16a16 16 0 0 1-16-16z" fill="#fff"/><path d="M0 146h160v9H0z" fill="#9cc3ee"/><rect x="100" y="126" width="34" height="22" rx="3" fill="#f5f5f7"/><rect x="18" y="168" width="60" height="7" rx="3.5" fill="#d2d2d7"/></svg>`).join('');
+$('#boothSeg').onclick=e=>{const b=e.target.closest('button');if(!b)return;press($('#boothSeg'),b);const k=+b.dataset.k;$$('#booths svg').forEach((s,i)=>s.classList.toggle('off',k&&i>0));$('#n1').textContent=k?'10분':'60분';$('#n2').textContent=k?'1곳':'6곳';$('#n3').textContent=k?'1개':'2개'};
+
+/* 처리 과정 */
+const pI=['<path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>','<path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6z"/><path d="m9 12 2 2 4-4"/>','<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5M8.5 11h5"/>','<path d="M5 5h14v11H11l-4 4v-4H5z"/>','<path d="M4 12h14m-6-6 6 6-6 6"/>'];
+const pS=[['민원 접수','웹 챗봇이나 전화로 받습니다','직원용 내부망 웹 챗봇(Dify·Flowise 노코드)이나 대민 야간 전화망(SIP/CTI)에서 질의와 음성을 실시간으로 수신합니다.'],['개인정보 가림','이름과 번호를 먼저 지웁니다','망연계 게이트웨이(DMZ)에서 성명·전화번호·주소를 [NAME_1], [PHONE_1]로 바꿉니다. 음성봇은 화재·자살 등 긴급 키워드를 감지하면 LLM을 건너뛰고 당직실로 호전환합니다.'],['근거 검색','매뉴얼에서 근거를 찾습니다','HWP·PDF 표를 마크다운으로 정제하고 Parent-Child 청킹과 is_active 최신성 필터를 적용합니다. BM25와 벡터를 함께 검색한 뒤 Reranker로 상위 3~5개 근거만 추립니다.'],['답변 생성','근거 안에서만 답합니다','근거 문서 밖의 추측을 금지하는 가드레일과 소관 부서 분류 Few-shot 예시를 적용하고, 정해진 형식으로 답변을 만듭니다.'],['안내와 인계','출처와 함께 전달합니다','매뉴얼과 조항 출처를 반드시 표기합니다. 음성봇은 1.5초 이내에 음성으로 답하고, 익일 인계 보고서와 관리자 SMS 알림을 보냅니다.']];
+$('#pipe').innerHTML=pS.map((s,i)=>`<button data-i="${i}"><i><svg class="ic" viewBox="0 0 24 24">${pI[i]}</svg></i>${s[0]}</button>`).join('');
+let pc=0;const pipe=i=>{pc=i;$$('#pipe button').forEach((b,k)=>{b.setAttribute('aria-pressed',k===i);b.classList.toggle('past',k<i)});$('#pt').innerHTML=`<h3>${pS[i][1]}</h3><p class="sub">${pS[i][2]}</p>`;$('#pp').disabled=!i;$('#pn').disabled=i===4};
+$('#pd').innerHTML=`<div id="pt"></div><div class="rb"><button id="pp" aria-label="이전 단계"><svg class="ic" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button id="pn" aria-label="다음 단계">${arrow}</button></div>`;
+$('#pp').onclick=()=>pipe(pc-1);$('#pn').onclick=()=>pipe(pc+1);$('#pipe').onclick=e=>{const b=e.target.closest('button');if(b)pipe(+b.dataset.i)};pipe(0);
+
+/* 보안 */
+const arch={O:['업무망과 외부 API 연계','공개','당직 매뉴얼, 부서 안내, 일반 공문','수백만 원','1~2개월, 자체 개발','개인정보를 가린 뒤 외부 API를 호출합니다.'],S:['공공 SaaS 구독','민감','회의록 요약, 보도자료, 공통 도구','초기 구축비 없음','2~4주, 디지털서비스몰','CSAP 인증을 받은 클라우드를 구독합니다.'],C:['자체 폐쇄망 구축','기밀','내부 감사, 개인정보 포함 민원 DB','수억~수십억 원','6개월~1년 이상','외부와 끊긴 망 안에서 sLLM을 운영합니다.']};
+const nc={O:'light-dark(#d9e8fb,#17395f);color:light-dark(#0b3a70,#cfe5ff)',S:'light-dark(#8fc0f5,#1c5c9e);color:light-dark(#062a52,#fff)',C:'#0062c4;color:#fff'};
+const nb=(k,in_)=>`<div class="nest" data-n="${k}" style="background:${nc[k]};${k==='O'?'':'margin-top:16px;'}${k==='C'?'padding-block:38px':''}"><button style="font-weight:700;font-size:21px;min-height:44px;width:100%">${arch[k][1]} <span style="font-weight:400;font-size:15px">${k}등급</span></button>${in_}</div>`;
+$('#nest').innerHTML=nb('O',nb('S',nb('C','')));
+const kv=a=>a.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('');
+const sec=k=>{$$('#nest .nest').forEach(n=>{const on=n.dataset.n===k;n.classList.toggle('sel',on);n.querySelector('button').setAttribute('aria-pressed',on)});const a=arch[k];$('#secd').innerHTML=`<h3>${a[0]}</h3><p class="sub" style="margin-top:8px">${a[5]}</p><dl class="kv">${kv([['알맞은 업무',a[2]],['초기 예산',a[3]],['도입 기간',a[4]]])}</dl>`};
+$('#nest').onclick=e=>{const n=e.target.closest('.nest');if(n)sec(n.dataset.n)};sec('O');
+
+/* 교육 */
+$$('[data-sc]').forEach(b=>b.onclick=()=>$('#rowT').scrollBy({left:b.dataset.sc*346,behavior:still?'auto':'smooth'}));$('#rowT').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();$('#rowT').scrollBy({left:d*346,behavior:'smooth'})}};
+$('#draft-gov-input').oninput=e=>$$('.gov').forEach(g=>g.textContent=e.target.value.trim()||'○○시');
+$('#copyDraft').onclick=()=>copy($('#doc').innerText);if(self===top){$('#printDraft').hidden=false;$('#printDraft').onclick=()=>print()}
+$('#prSeg').onclick=e=>{const b=e.target.closest('button');if(b){press($('#prSeg'),b);$$('[data-pr]').forEach(c=>c.hidden=c.dataset.pr!==b.dataset.p)}};
+const chk=()=>{const n=$$('#chk input:checked').length;$('#chkT').textContent=n===4?'모두 확인했습니다. 출품할 준비가 됐습니다.':`4개 중 ${n}개 확인`;$('#chkB').style.setProperty('--w',n*25+'%')};$('#chk').onchange=chk;chk();
+
+/* 시뮬레이터 */
+$('#simC').innerHTML=presets.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');let say='';
+const sim=()=>{const r=$('#sim-input').value.trim();if(!r){$('#sim-input').focus();return}const m=maskText(r),j=judge(r);say=j.say;$('#o1').innerHTML=m.h;$('#o2').textContent=m.c?`개인정보 ${m.c}건을 가렸습니다.`:'가릴 개인정보가 없습니다.';$('#o3').innerHTML=`<div class="lv ${j.hot?'hot':''}">${j.lv}</div><dl class="kv" style="margin:16px 0 20px">${kv([['담당 부서',j.dept],['즉시 조치',j.act]])}</dl><h3>이렇게 응대하세요</h3><p class="quote">${j.say}</p><button type="button" class="pill gray" id="cpSay">응대 멘트 복사</button>`;$('#cpSay').onclick=()=>copy(say)};
+$('#simF').onsubmit=e=>{e.preventDefault();sim()};$('#simC').onclick=e=>{const b=e.target.closest('button');if(b){$('#sim-input').value=presets[b.dataset.i][2];sim()}};$('#sim-input').value=presets[0][2];sim();
+
+/* 진단 */
+const qs=[['data','데이터 보안 등급',[['O','공개','법령, 매뉴얼, 편람'],['S','민감','회의록, 행정문서'],['C','기밀','감사, 개인정보 DB']]],['budget','가용 예산',[['low','소액','수백~수천만 원'],['mid','중간','1~5억 원 내외'],['high','대규모','수억~수십억 원']]],['match','지방비 매칭',[['none','어려움','0% 희망'],['some','가능','25~40%']]],['domain','추진 분야',[['admin','민원, 당직, 행정 효율',''],['welfare','돌봄, 복지, 소상공인',''],['platform','자체 통합 플랫폼 구축','']]]];
+$('#dg').innerHTML=qs.map(q=>`<fieldset><legend>${q[1]}</legend><div class="opt">${q[2].map((o,i)=>`<label><input type="radio" name="${q[0]}" id="dg-${q[0]}-${o[0]}" value="${o[0]}"${i?'':' checked'}>${o[1]}${o[2]?` <small>${o[2]}</small>`:''}</label>`).join('')}</div></fieldset>`).join('');
+let rxT='';const rx=()=>{const v=k=>$(`#dg [name=${k}]:checked`).value,no=v('match')==='none',a=arch[v('data')];
+ const f=v('domain')==='welfare'?(no?['보건복지부 AX-Sprint','실증 수요기관으로 참여하면 지방비 부담 없이 돌봄·복지 AI를 도입할 수 있습니다.']:['보건복지부 스마트 사회서비스 시범사업','TRL 8단계 이상 기술을 활용한 지역 맞춤형 돌봄에 국비를 지원합니다.']):v('domain')==='platform'||v('budget')==='high'?['행정안전부 첨단 정보기술 활용 공공서비스 촉진','국비 약 60%. 광역 단위 독립형 AI 플랫폼과 연계하는 방안도 검토하세요.']:no?['범정부 초거대 AI 공통기반 활용','중랑구와 화성시처럼 직원이 바이브코딩으로 직접 개발하는 방식과 함께 추진합니다.']:['행정안전부 공공 AI 서비스 지원','NIA 주관, 국비 최대 75%. 과제당 약 1.4억 원을 지원하는 공감e가득도 후보입니다.'];
+ rxT=`도입 방식: ${a[0]}\n초기 예산: ${a[3]}\n도입 기간: ${a[4]}\n추진 전략: ${f[0]} - ${f[1]}`;
+ $('#rx').innerHTML=`<p>알맞은 도입 방식</p><h3>${a[0]}</h3><p>${a[5]}</p><dl class="kv">${kv([['초기 예산',a[3]],['도입 기간',a[4]]])}</dl><p>추천 재원과 전략</p><h3>${f[0]}</h3><p>${f[1]}</p><p style="margin:24px 0 22px;font-size:15px">중앙부처 공고는 1~3월에 몰립니다. 전년도 말까지 기본계획과 수요 검증 실적을 갖추면 유리합니다.</p><button type="button" class="pill" id="cpRx">결과 복사</button>`;$('#cpRx').onclick=()=>copy(rxT)};$('#dg').onchange=rx;rx();
+
+/* 화면 모드 */
+const th=(t,s)=>{if(s||t){t?document.documentElement.dataset.theme=t:delete document.documentElement.dataset.theme}$$('#theme button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));if(s)try{localStorage.setItem('ax-mode',t)}catch{}};
+let t0='';try{t0=localStorage.getItem('ax-mode')||''}catch{}th(t0);$('#theme').onclick=e=>{const b=e.target.closest('button');if(b)th(b.dataset.t,1)};
+route();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
